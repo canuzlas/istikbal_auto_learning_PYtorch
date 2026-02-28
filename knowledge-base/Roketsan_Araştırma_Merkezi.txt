@@ -1,0 +1,7 @@
+# Roketsan Araştırma Merkezi
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Roketsan%20Ara%C5%9Ft%C4%B1rma%20Merkezi
+# Çekilme: 2026-02-28T04:24:40.326Z
+############################################################
+Roketsan Araştırma Merkezi, (resmî olarak Roketsan Uydu Fırlatma, Uzay Sistemleri ve İleri Teknolojiler Araştırma Merkezi), Türk savunma sistemleri şirketi Roketsan'ın uzay ile ilgili teknolojiler için bir araştırma merkezidir. 30 Ağustos 2020 tarihinde Ankara merkezli olarak kurulmuştur.
+Araştırma merkezinin projelerinden biri, 100 kg'a (220 lb) kadar olan küçük uyduları en az 400 km (250 mi) yüksekliğindeki alçak dünya yörüngelerine gönderebilen bir Mikro Uydu Fırlatma Sisteminin (MSLS) geliştirilmesidir. Sistemin 2025 yılında devreye girmesi planlanmaktadır.

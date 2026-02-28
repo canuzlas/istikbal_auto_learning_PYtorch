@@ -1,0 +1,25 @@
+{
+  "daemon": {
+    "cycle_delay_ms": 5000,
+    "auto_train_threshold_kb": 500,
+    "log_interval_ms": 60000,
+    "max_knowledge_files": 10000
+  },
+  "scraping": {
+    "max_per_source": 5,
+    "request_timeout_ms": 15000,
+    "max_content_length_mb": 5,
+    "min_content_length": 200
+  },
+  "quality": {
+    "min_turkish_score": 50,
+    "min_quality_score": 50,
+    "min_content_chars": 200,
+    "dedup_threshold": 5
+  },
+  "training": {
+    "auto_retrain": true,
+    "epochs": 20,
+    "batch_size": 64
+  }
+}

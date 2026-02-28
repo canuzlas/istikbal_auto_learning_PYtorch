@@ -1,0 +1,7 @@
+# Tim Berners-Lee
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Tim%20Berners-Lee
+# Çekilme: 2026-02-28T04:47:10.701Z
+############################################################
+Sör Timothy John Berners-Lee (d. 8 Haziran 1955, Londra), İngiliz mühendis ve bilgisayar bilimi profesörü. Daha çok World Wide Web'in mucidi olarak tanınmaktadır.
+1989'da CERN laboratuvarlarında HTML işaretleme dilini geliştirerek Dünya Çapında Ağ (WWW) olarak da tanımlanan bilgi paylaşım sistemini kurmuştur. Aynı zamanda 1990 yılında ilk web tarayıcısı yazılımını geliştirmiştir. 1994 yılında ağ ile ilgili standartları dünya çapında belirleyecek açık bir kurum olan W3C'yi kurmuştur ve başkanlığını yapmıştır. İnsanlık kültürüne katkılarından ötürü 2004 yılında kendisine kraliçe II. Elizabeth tarafından sör (sir) unvanı verilmiştir. Berners-Lee, şu anda Dünya Çapında Ağ Konsorsiyumu'nun (W3C) başkanı, MIT ve Oxford Üniversitesi'nde bilgisayar bilimi profesörüdür.

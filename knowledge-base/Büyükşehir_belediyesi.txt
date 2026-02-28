@@ -1,0 +1,7 @@
+# Büyükşehir belediyesi
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk%C5%9Fehir%20belediyesi
+# Çekilme: 2026-02-28T12:34:48.548Z
+############################################################
+Büyükşehir belediyesi, Türkiye'deki yerel yönetim birimlerinden biridir. Nüfusu 750 binin üzerinde olan illerde kurulan ve ilin tamamına hizmet vermek amacıyla oluşturulan bir yapıdır. Bu sistem, söz konusu nüfus kriterini karşılayan illerde, şehir genelinde entegre ve kapsamlı hizmetlerin sunulmasını amaçlar.
+Türkiye'de nüfusu 750 binin altındaki illerde ise, belediye hizmetleri daha çok ilçe ve belde düzeyinde organize edilir ve bu bölgelerde, ilin tamamını kapsayacak şekilde hizmet veren bir üst belediye yapısı bulunmaz. Buna karşın, büyükşehir belediyeleri, ilçe belediyeleriyle birlikte çalışarak, kapsadıkları ilin tamamına yönelik hizmetler sağlar ve şehrin bütünleşik bir yönetimini gerçekleştirirler.

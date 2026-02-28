@@ -1,0 +1,8 @@
+# Nimbus Projesi
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Nimbus%20Projesi
+# Çekilme: 2026-02-28T12:46:23.686Z
+############################################################
+Nimbus Projesi (İbranice: פרויקט נימבוס), İsrail hükûmetinin ve İSK tarafından yürütülen bir bulut bilişim projesidir. İsrail Finans Bakanlığı, projeyi Nisan 2021'de, hükûmete “savunma sistemi ve diğer her şeyi kapsayacak bir bulut altyapısı” sağlamak amacıyla duyurdu.
+Sözleşmeye göre, şirketler yerel sunucu çiftlikleri kuracak ve verileri sıkı güvenlik önlemleriyle “İsrail sınırları içinde” tutacaktır.
+Google Cloud'un, yapay zekâ, yüz tanıma, otomatik fotoğraf sınıflandırma, nesne takibi ve duygu analizi gibi teknolojileri İsrail Savunma Kuvvetleri ile Şin Bet'e sağlayabileceği belirtiliyor. Nimbus Projesi'nin tam olarak hedefi açıklanmamış olsa bile, Google Cloud, yapay zeka, yüz tanıma sistemleri, otomatik fotoğraf kategorizasyonu, obje takibi, duygu analizi gibi sistemlerini İsrail Savunma Kuvvetleri'ne ve Şin Bet'e verebilecek. Daha önce Amerika Birleşik Devletleri Gümrük ve Sınır Muhafaza kurumu bu sistemleri sınırı gözetlemek için kullandı.

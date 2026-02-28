@@ -1,0 +1,23 @@
+# Mutlak konum
+# Kaynak: Wikipedia - Fizik
+# URL: https://tr.wikipedia.org/wiki/Mutlak%20konum
+# Çekilme: 2026-02-28T04:42:11.384Z
+############################################################
+Mutlak konum veya Matematik konumu coğrafi terminolojide kullanılan ve bir yerin enlem ve boylamlara göre Dünya üzerindeki yerini koordinat sistemiyle kesin olarak belirleyen konumdur.
+
+== Tanımı ==
+Mutlak konum insanların “nerede?” gibi sorularının cevaplarını veren bir coğrafi terminolojidir. Bir mekanın konumu asla değişmiyorsa bu mutlak konumdur, asla değişkenlik göstermez ve %100 kesinlik içermektedir. Bir noktanın konumu tarif edilirken koordinat sistemi kullanılmaktadır.
+Mutlak konum, üç boyutlu ortamda referans sistemiyle noktanın sabit yerini işaret eder. Kartezyen koordinat ızgarasından (Küresel koordinat sistemi veya Elipsoid tabanlı Dünya Jeodezi Sistemi gibi) belirli benzer yöntemlerle mutlak ve sabit bir enlem ve boylam eşleşmesi kullanılarak belirlenebilir.
+
+=== Koordinat örnekleri ===
+İstanbul'un mutlak konumu: 41°N, 28°E
+Ankara'nın mutlak konumu: 39°N, 32°E
+İzmir'in mutlak konumu: 38°N, 27°E
+
+=== Mutlak konumun göreceliliği ===
+Mutlak konumlar da başka referans sistemleri için göreceli konumlardır, çünkü mutlak konumlar sabit bir referans noktasına ihtiyaç duyar. Mesela; İngiltere'nin Greenwich kentinden geçen Başlangıç meridyeni doğusundaki ve batısındaki derece sayısının eşit olmasıyla ekvatorun kuzey ve güney enlem derece sayısının eşit olması bu yüzdendir. Enlem ve boylam bu hayali veya oransal seçilmiş noktaya göre ifade edildiğinden, matematik konum da göreceli bir konumdur. Göreceli konum mutlak konumun tam tersi sabit bir değildir, değişkenlik gösterir. Örneğin Fırat nehri, Gaziantep'te yaşayan biri için doğuda yer alırken Şanlıurfa'da yaşayan biri için batıda yer almaktadır. Ya da Pozantı, Adana'da yaşayan biri için kuzeybatıda yer alırken Konya'da yaşayan biri için güneydoğuda yer almaktadır.
+
+== Ayrıca bakınız ==
+Coğrafi konum
+
+== Kaynakça ==

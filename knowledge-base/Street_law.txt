@@ -1,0 +1,6 @@
+# Street law
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Street%20law
+# Çekilme: 2026-02-28T04:22:24.815Z
+############################################################
+Street law. 1972 yılında Georgetown Üniversitesinde geliştirilen bir programdır. Hukuk öğrencilerine aktif bir rol yüklemektedir. Programın asıl amacı, sıradan vatandaşların hukuku pratik bir şekilde öğrenmesidir. Programda, insan hakları, demokrasinin temel prensipleri, sorun çözme terminolojisi, ceza ve medeni hukuk, iş hukuku, aile hukuku ve tüketici hukuku öğretilmektedir. Günümüzde dünyanın dört bir yanında uygulanmaya devam eden bir program olmuştur.

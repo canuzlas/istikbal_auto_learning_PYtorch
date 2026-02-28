@@ -1,0 +1,7 @@
+# Yapay uydu izleme
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Yapay%20uydu%20izleme
+# Çekilme: 2026-02-28T12:35:12.293Z
+############################################################
+Yapay uydu izleme veya yapay uydu tespiti, Dünya yapay uydularını izleme ve gözlemden oluşan bir tür hobidir. Bu işle uğraşanlara gözlemci veya rasatçı denmektedir.
+Yapay uydular, sürtünmeden bir yerden kayıyormuş gibi yavaş yavaş ilerlerler ve Dünya yörüngesinde dönüşünü tamamlarlar. Uydular, Güneş'ten gelen ışığı yansıtırlar. Gözlemlerde hava kirliliği olmayan bölgeler seçilir.

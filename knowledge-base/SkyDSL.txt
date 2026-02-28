@@ -1,0 +1,8 @@
+# SkyDSL
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/SkyDSL
+# Çekilme: 2026-02-28T04:23:33.041Z
+############################################################
+skyDSL, uydu aracılığı ile tek yönlü uydu internet hizmeti veren bir firmadır. Avrupa'nın geniş bir bölgesinde hizmet vermektedir.
+skyDSL, veri alışı bağlantısında uydu bağlantısını kullanır. Veri gönderiminde ise bir modem veya ISDN bağlantısı kullanılır.
+Bu internet bağlantısında hızın büyük bir faktörü kullanım yoğunluğudur. Çünkü internet bütün kullanıcılar tarafından paylaşılır. Bir indirme esnasında aktarım oranı diğer kullanıcıların indirmelerine göre dalgalı olabilir.

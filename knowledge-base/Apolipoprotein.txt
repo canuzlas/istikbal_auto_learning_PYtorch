@@ -1,0 +1,7 @@
+# Apolipoprotein
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Apolipoprotein
+# Çekilme: 2026-02-28T04:35:13.456Z
+############################################################
+Apolipoproteinler, lipitlerle beraber lipoproteinleri oluştururlar. Lipitler tek başlarına suda çözünmezler, buna karşın apoliproteinler hem lipitelere bağlanabilirler hem de suda çözünebilirler. Bunun nedeni, apolipoproteinlerin amfipatik, yani kısmen hidrofobik, kısmen hidrofilik olmasıdır. Hidrofobik yüzeyleri hidrofobik olan lipitlere bağlanır, hidrofilik yüzeyleri ise, meydan gelen lipit-protein kompleksinin (lipoproteinin) suda çözünmesini sağlar.
+Hayvanlarda apolipoproteinler lipitlerin kanda taşınabilmelerini sağlar. Bunun yanı sıra, enzim kofaktörü ve reseptör ligandı işlevleri de görebilirler.

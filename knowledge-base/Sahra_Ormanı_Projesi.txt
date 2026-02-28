@@ -1,0 +1,7 @@
+# Sahra Ormanı Projesi
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Sahra%20Orman%C4%B1%20Projesi
+# Çekilme: 2026-02-28T12:40:40.340Z
+############################################################
+Sahra Ormanı Projesi, Projesi, sıcak ve kurak bölgelerde tatlı su, gıda ve yenilenebilir enerji sağlamanın yanı sıra ıssız çöl alanlarını yeniden yeşillendirmeyi amaçlamaktadır. Kurucu ekip, Seawater Greenhouse Ltd, Exploration Architecture, Max Fordham Consulting Engineers ve Bellona Vakfı'ndan oluşuyordu.
+Önerilen teknoloji, tuzlu su soğutmalı seraları, doğrudan fotovoltaik (PV) veya dolaylı olarak yoğunlaştırılmış güneş enerjisi ve çöl yeniden bitkilendirme teknolojilerini bir araya getiriyor. Bu teknolojilerin entegrasyonuyla sürdürülebilir ve karlı bir enerji, gıda, bitki örtüsü ve su kaynağı sağlanması amaçlanıyor. Önerilen proje, deniz suyunun büyük miktarlarda buharlaştırılacağı bir ölçekte planlanıyor. Deniz seviyesinin altındaki yerlerin kullanılması, pompalama maliyetlerini azaltacaktır. Katar'da bir proje tamamlanmış olup Ürdün ve Tunus'ta pilot projeler başlatılmıştır.

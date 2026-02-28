@@ -1,0 +1,6 @@
+# Gökbilimsel görme
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/G%C3%B6kbilimsel%20g%C3%B6rme
+# Çekilme: 2026-02-28T12:33:45.288Z
+############################################################
+Astronomik görme, dünya atmosferindeki çalkantıdan dolayı yıldızlar gibi astronomik cisimlerin bulanık ve göz kırpar gibi görülmelerine atıfta bulunur. Rüzgarlı bir günde göl tabanını bakınca gördüğümüz görüntü ile aynıdır.

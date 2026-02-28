@@ -1,0 +1,7 @@
+# HERE WeGo
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/HERE%20WeGo
+# Çekilme: 2026-02-28T12:32:38.830Z
+############################################################
+HERE WeGo (eskiden HERE Maps), Android ve iOS için bir harita ve navigasyon uygulaması ve Here şirketi (HERE Global BV) tarafından bir masaüstü web haritalama servisidir. Orijinal olarak Nokia tarafından geliştirilen uygulama, ilk olarak Windows Phone ve World Wide Web için 2013 yılında piyasaya sürüldü. Nokia Maps'in yenilenen bir sürümü olarak HERE Maps, 10 Mart 2014'te iOS App Store'da, 11 Mart 2015'te Google Play Store'da yayınlandı ve isim Temmuz 2016'da HERE WeGo olarak değiştirildi. Haritalar iki ila üç aylık aralıklarla güncellenir.
+HERE tarafından yayınlanan istatistikler, lansmanından birkaç hafta sonra Android platformunda 1.000.000 indirmeye ulaştığını, lansmanından 12 hafta sonra, 2,5 milyon indirme sayısına ulaştığını ve Şubat 2015'in ortasına kadar 3 milyona ulaştığını bildirmiştir. Mart 2015'e kadar yalnızca Google Play Store'dan 4 milyona ulaştı. 4 Ağustos 2015 itibarıyla Google Play indirmeleri 2016 başında 5 milyona ve 10 milyona ulaştı.

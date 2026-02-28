@@ -1,0 +1,8 @@
+# Örüntü
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/%C3%96r%C3%BCnt%C3%BC
+# Çekilme: 2026-02-28T04:45:28.594Z
+############################################################
+Örüntü, çoğunlukla uzaysal ve geometrik karaktere sahip, iki veya üç boyutlu bir nesne olarak düşünülebilir. Ancak en bilinen anlamı ile örüntü, belli bir kurala göre devam eden sayı ya da şekil dizisidir.
+Türk Dil Kurumu'nun güncel sözlüğüne göre örüntü olay veya nesnelerin düzenli bir biçimde birbirini takip ederek gelişmesidir.
+Örnek verecek olursak haftanın günleri bir örüntüdür.

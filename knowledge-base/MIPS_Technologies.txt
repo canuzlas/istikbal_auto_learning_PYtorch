@@ -1,0 +1,6 @@
+# MIPS Technologies
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/MIPS%20Technologies
+# Çekilme: 2026-02-28T12:32:42.208Z
+############################################################
+MIPS Technologies, Amerikalı yarı iletken tasarım firmasıdır. MIPS Mimarisiyle bilinen firma; nesnelerin interneti, mobil uygulamalar, gömülü sistemler, ağ ve akıllı ev alanlarında kullanılmak üzere işlemci mimarisi ve çekirdeklerini geliştirmektedir.

@@ -1,0 +1,370 @@
+# Stefan-Boltzmann yasası
+# Kaynak: Wikipedia - Astronomi
+# URL: https://tr.wikipedia.org/wiki/Stefan-Boltzmann%20yasas%C4%B1
+# Çekilme: 2026-02-28T12:47:36.141Z
+############################################################
+Stefan Boltzmann yasası bir nesnenin sıcaklığı ile yaptığı ışınım arasındaki ilişkiyi veren bir fizik yasasıdır. Josef Stefan (1835-1893) bu ilişkiyi ortaya koymuş, öğrencisi Ludwig Boltzmann (1844-1906) ise ilişkinin kuramsal temelini oluşturmuştur.
+
+== Işınım ==
+Sıcaklığı mutlak 00 K derecenin üstünde olan bütün nesneler ışınım yaparlar. Bu ışınımın frekans bandı Wien yasası ile verilir. Işınımın miktarı ise Stefan Boltzamann yasası ile belirlenir.Işınım miktarı mutlak sıcaklığın dördüncü kuvveti ile orantılıdır. Buna göre sıcaklığın iki misline çıkarılması çevreye yayılan ışınımın on altı misline çıkması sonucunu doğurur.
+
+== Yasa ==
+Boltzmann'ın geliştirdiği yasa şöyledir;
+
+
+
+
+  H
+  =
+  A
+  ⋅
+  e
+  ⋅
+  σ
+  ⋅
+
+  T
+
+  4
+
+
+
+
+  {\displaystyle H=A\cdot e\cdot \sigma \cdot T^{4}}
+
+
+Burada H birim zamandaki toplam ışınım, A nesne yüzey alanı ve T de mutlak sıcaklıktır. e nesnenin renk ve yüzey yapısına bağlı olan bir katsayıdır. Bu katsayı koyu renkli cisimlerde 1 e yakın iken açık renkli cisimlerde daha düşük değerlere sahiptir.
+
+
+
+
+  σ
+
+
+  {\displaystyle \sigma }
+
+ Stephan Boltzmann sabitidir ve değeri de
+
+
+
+
+  σ
+  =
+  5.6704
+  ⋅
+
+  10
+
+  −
+  8
+
+
+  W
+  ⋅
+
+  K
+
+  −
+  4
+
+
+  .
+
+  m
+
+  −
+  2
+
+
+
+
+  {\displaystyle \sigma =5.6704\cdot 10^{-8}W\cdot K^{-4}.m^{-2}}
+
+dir.
+
+== Işınım ve emilim ==
+Gerçekte ışınım yapan her nesne aynı zaman çevresindeki nesnelerin ışınımın da emer. Bu sebeple nesne çevre ile karşılaştırılabilir bir sıcaklıkta ise yasanın şu hali kullanılır;
+
+
+
+
+  H
+  =
+  A
+  ⋅
+  e
+  ⋅
+  σ
+  ⋅
+  (
+
+
+
+  T
+
+  i
+
+
+
+
+  4
+
+
+  −
+
+
+
+  T
+
+  e
+
+
+
+
+  4
+
+
+  )
+
+
+  {\displaystyle H=A\cdot e\cdot \sigma \cdot ({T_{i}}^{4}-{T_{e}}^{4})}
+
+
+Burada Tı ışınım yapan nesne sıcaklığı, Te ise çevre sıcaklığıdır.
+
+== Yıldızların yarıçapı ==
+Yıldız sıcaklığı çevreden çok daha yüksek olduğundan
+
+
+
+
+
+  T
+
+  e
+
+
+
+
+
+  {\displaystyle {T_{e}}}
+
+ ihmal edilebilir.
+Bu gibi küresel nesnelerde yüzey alanı
+
+
+
+  A
+  =
+  4
+  ⋅
+  π
+  ⋅
+
+  R
+
+  2
+
+
+
+
+  {\displaystyle A=4\cdot \pi \cdot R^{2}}
+
+ olduğundan ışınım;
+
+
+
+
+  H
+  =
+  4
+  ⋅
+  e
+  ⋅
+  π
+  ⋅
+
+  R
+
+  2
+
+
+  ⋅
+  σ
+  ⋅
+
+  T
+
+  4
+
+
+
+
+  {\displaystyle H=4\cdot e\cdot \pi \cdot R^{2}\cdot \sigma \cdot T^{4}}
+
+
+Bir yıldızın ışınımı ile Güneş'ın ışınımı karşılaştırılacak olursa;
+
+
+
+
+
+
+
+  H
+
+  y
+
+
+
+  H
+
+  g
+
+
+
+
+  =
+
+
+
+
+
+
+  R
+
+  y
+
+
+
+
+  2
+
+
+  ⋅
+
+
+
+  T
+
+  y
+
+
+
+
+  4
+
+
+
+
+
+
+
+  R
+
+  g
+
+
+
+
+  2
+
+
+  ⋅
+
+
+
+  T
+
+  g
+
+
+
+
+  4
+
+
+
+
+
+
+
+  {\displaystyle {\frac {H_{y}}{H_{g}}}={\frac {{R_{y}}^{2}\cdot {T_{y}}^{4}}{{R_{g}}^{2}\cdot {T_{g}}^{4}}}}
+
+
+Burada y indisi yıldızı g indisi ise güneşi gösterir. Şayet Güneş değerleri 1 birim kabul edilecek olursa,
+
+
+
+
+
+
+  H
+
+  y
+
+
+
+  =
+
+
+
+
+
+  R
+
+  y
+
+
+
+
+  2
+
+
+  ⋅
+
+
+  T
+
+  y
+
+
+
+
+
+  4
+
+
+
+
+  {\displaystyle {H_{y}}={{R_{y}}^{2}\cdot {T_{y}}}^{4}}
+
+
+Yıldız yarı çapı Güneş yarıçapı cinsinden;
+
+
+
+
+  R
+  =
+
+
+
+  H
+
+
+  T
+
+  2
+
+
+
+
+
+
+  {\displaystyle R={\frac {\sqrt {H}}{T^{2}}}}
+
+
+Bu yöntem toplam ışınımı ve yüzey sıcaklığı bilinen bir yıldızın yıldızın yarıçapının kestirilmesini sağlar.
+
+== Kaynakça ==

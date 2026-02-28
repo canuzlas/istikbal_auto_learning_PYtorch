@@ -1,0 +1,6 @@
+# Erken erişim
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Erken%20eri%C5%9Fim
+# Çekilme: 2026-02-28T04:31:36.102Z
+############################################################
+Erken erişim, erken finansman, alfa erişimi veya ücretli alfa, tüketicilerin çeşitli geliştirme döngülerinde (ön alfa, alfa, beta) bir oyun için ödeme yapabilmesini ve ön sürüm ve sonraki tam sürümlerine erişebilmesini, bir yandan da geliştiricinin oyun üzerinde çalışmaya devam etmek için bu geliri kullanmasını sağlayan fonlama modelidir. Erken erişime katılmak için ödeme yapanlar genelde oyunda hata ayıklama, geri bildirim ve öneriler sunma konularında yardımcı olurlar ve bazen oyundaki özel ögelere erişebilirler. Erken erişim yaklaşımı, bağımsız geliştirici oyunları (indie oyun) için finansman sağlamak üzere yaygın bir yöntemdir ve kitlesel fonlama dahil olmak üzere diğer finansman mekanizmaları ile birlikte kullanılabilir.

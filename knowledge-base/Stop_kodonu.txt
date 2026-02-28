@@ -1,0 +1,6 @@
+# Stop kodonu
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Stop%20kodonu
+# Çekilme: 2026-02-28T12:48:06.921Z
+############################################################
+Stop kodonu veya durdurma kodonu, translasyon sürecini sonlandıran bir kodon. Kodonlar üçer nükleotitten oluşur ve amino asitleri kodlar. Translasyon sürecini bitiren üç çeşit durdurma kodonu (TAG/AUC, TGA/ACU ve TAA/AUU) vardır. Süreç, ribozomun mRNA'daki başlama kodonunu okumasıyla başlar ve durdurma kodonunu okumasıyla sonlanır ve amino asit zinciri tamamlanmış olur. Bazen bir nokta mutasyonu bu kodonu meydana getirir ve translasyon süreci beklenenden önce son bulur (anlamsız mutasyon).

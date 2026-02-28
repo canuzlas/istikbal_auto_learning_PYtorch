@@ -1,0 +1,8 @@
+# IKAROS
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/IKAROS
+# Çekilme: 2026-02-28T12:32:49.375Z
+############################################################
+IKAROS (Interplanetary Kite-craft Accelerated by Radiation Of the Sun), Japonya Uzay Araştırma Ajansı (JAXA) tarafından geliştirilen bir uzay sondasıdır. 20 Mayıs 2010 tarihinde H-IIA roketi ile Tanegashima Uzay Merkezi'nden Akatsuki ve diğer dört uzay aracı ile birlikte fırlatıldı. IKAROS, gezegenler arası alanda uzay yelkeni teknolojisini başarıyla deneyen ilk uzay aracıdır.
+IKAROS 8 Aralık 2010'da, yaklaşık 80.800 km (50.200 mil) mesafeden Venüs'ün yanından geçerek planlanan görevi başarıyla tamamladı ve uzatılmış görev aşaması başlatıldı. JAXA'ya göre, IKAROS planlanan tüm deneyleri Aralık 2010'da tamamlamıştı, ancak görev "güneş yelkenini kontrol etme becerisinin geliştirilmesi için" bu tarihten sonra da devam etti.
+Mayıs 2014'te IKAROS Güneş'in etrafında on aylık bir yörüngedeydi ve yetersiz güç nedeniyle her yörüngenin yedi ayını uyku modunda geçiriyordu. Uzay aracı, 23 Nisan 2015 tarihinde Dünya'dan yaklaşık 120 milyon kilometre mesafedeyken 4. kez uyku modundan uyandı. JAXA 21 Mayıs 2015'te, IKAROS'tan sinyal alamadı ve uzay aracının beklendiği gibi beşinci kez uyku moduna geçtiği sonucuna vardı. Mayıs 2015 verilerine göre o sırada IKAROS, Dünya'dan yaklaşık 110 milyon kilometre ve Güneş'ten yaklaşık 130 milyon kilometre uzaklıktaydı.

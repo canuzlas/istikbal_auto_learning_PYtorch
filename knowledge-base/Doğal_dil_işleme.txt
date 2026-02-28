@@ -1,0 +1,6 @@
+# Doğal dil işleme
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Do%C4%9Fal%20dil%20i%C5%9Fleme
+# Çekilme: 2026-02-28T12:41:17.005Z
+############################################################
+Doğal Dil İşleme, yaygın olarak NLP (Natural Language Processing) olarak bilinen yapay zekâ ve dilbilim alt kategorisidir. Türkçe, İngilizce, Almanca, Fransızca gibi doğal dillerin işlenmesi ve kullanılması amacı ile araştırma yapan bilim dalıdır.

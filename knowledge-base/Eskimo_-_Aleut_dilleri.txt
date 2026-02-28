@@ -1,0 +1,22 @@
+# Eskimo - Aleut dilleri
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Eskimo%20-%20Aleut%20dilleri
+# Çekilme: 2026-02-28T12:38:35.079Z
+############################################################
+Eskimo - Aleut dil ailesi, Grönland, Kanada, Alaska ve Sibirya'nın belli bölgelerinde konuşulan dillerdir. Eskimo - Aleut halklarının ana dilleridir.
+Günümüzde Rusya'ya bağlı Çukçi Yarımadası'nda birkaç ufak adacık halinde Yupik dilleri, Amerika Birleşik Devletlerine bağlı Alaska eyaletinde Yupik dilleri, Aleut ve İnuit dilleri, Kanada ve Grönland'da yalnızca İnuit dilleri bulunmaktadır. Eskimo - Aleut dilli halkların nüfusu 102.000 kişidir.
+
+Aleut dilleri [ale]
+Eskimo dilleri
+Yupik dilleri
+Sirenik Yupikçesi [ysr]
+Öz Yupik dilleri
+Sibirya Yupikçesi [ess]
+Naukan Yupikçesi [ynk]
+Alaska Yupikçesi (Yupikçe & Çupikçe) (Yup'ik) [esu]
+Supikçe (Sugpiaq ya da Alutiiq) [ems]
+İnuit dilleri
+İnyupikçe (Iñupiaq) [esi] & [esk]
+Batı Kanada İnuitçesi (Inuvialuktun) [ikt]
+Doğu Kanada İnuitçesi (Inuktitut) [ike]
+Grönland İnuitçesi (Kalaallisut) [kal]

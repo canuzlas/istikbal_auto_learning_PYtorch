@@ -1,0 +1,6 @@
+# Gaz ayırma
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Gaz%20ay%C4%B1rma
+# Çekilme: 2026-02-28T04:32:15.040Z
+############################################################
+Gaz ayırma, gazları birbirinden ayırarak birden çok gazı ya da tek bir gazı elde etmek için kullanılan farklı tekniklerin her birini tanımlayan kavramdır. Basınç salınımlı emilim, vakum salınımlı emilim ve sıcaklık salınımlı emilim olmak üzere üç salınımlı emilim tekniğinin yanı sıra kriyojenik ayırma ve membran gaz ayırma gibi yöntemler mevcuttur.

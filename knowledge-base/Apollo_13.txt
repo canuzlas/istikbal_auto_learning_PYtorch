@@ -1,0 +1,6 @@
+# Apollo 13
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Apollo%2013
+# Çekilme: 2026-02-28T04:38:26.272Z
+############################################################
+Apollo 13, Apollo Projesi kapsamında gerçekleştirilen yedinci insanlı uzay görevi ve üçüncü insanlı Ay yolculuğu görevi. Uzay aracı 11 Nisan 1970'te yerel saatle 13:13'te ABD'nin Florida eyaletindeki Kennedy Uzay Merkezi'nden fırlatıldı. Araçtaki ekipte astronot James "Jim" Arthur Lovell, John L. Swigert ve Fred W. Haise yer alıyordu. Fırlatmadan iki gün sonra, Dünya'dan yaklaşık olarak 320.000 km uzakta Apollo uzayaracında meydana gelen bir patlama sonucu hizmet modülünün oksijen stokları yitirildi ve enerji kesintisi yaşandı. Bunun üzerine mürettebat Ay Örümceği'ni bir "cankurtaran sandalı" olarak kullandı. Patlamada komuta modülü sistemleri sağlam kalmıştı, fakat enerji sarfiyatını önlemek için Dünya atmosferine girmeden kısa bir süre önceye kadar kapalı tutuldular. Mürettebat Ay'a inemedi, üstelik düşük sıcaklığa, susuzluğa ve elektrik kısıtlamasına dayanmak zorunda kaldı, fakat atmosfere girerken arkalarındaki yüzlerce NASA çalışanının hesaplamaları sayesinde uzaya sekmekten kurtulup, uzay tarihinin en ilginç kurtarma operasyonu sayesinde Dünya'ya sağ salim dönmeyi başardı. Bu olay tarihte "başarısız başarı" olarak adlandırılmıştır.

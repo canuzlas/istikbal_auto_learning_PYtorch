@@ -1,0 +1,8 @@
+# Somatik hipermutasyon
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Somatik%20hipermutasyon
+# Çekilme: 2026-02-28T12:39:20.550Z
+############################################################
+Somatik hipermutasyon veya SHM, edinilmiş bağışıklık sisteminin bir parçası olarak, sistemin yabancı cisimlere (örn. mikroplara) karşı durmasında görev alan hücre içi bir mekanizmadır. İlginlik olgunlaşmasının ana bileşenlerinden biridir.
+SHM, bağışıklık sisteminin, yabancı yapıları (antijenleri) tanımakta kullandığı almaç gruplarını çeşitlendirir ve bağışıklık sisteminin canlının yaşamı süresince karşılaştığı yeni tehditlere karşı uyum sağlamasını sağlar
+Somatik hipermutasyon immunoglobulin genlerinin çeşitli bölgelerini etkileyen programlanmış bir mutasyon sürecini kapsamaktadır. Mutasyonların diğer çeşitlerinden farklı olarak, SHM sadece yaşayan bağışıklık hücrelerini etkiler ve bu mutasyonlar yavrulara aktarılmaz Yanlış hedeflenmiş somatik hipermutasyon B-hücreleri, lenfomalarının gelişiminden sorumlu mekanizma olabileceği nedeniyle günümüzde araştırılmaktadır.

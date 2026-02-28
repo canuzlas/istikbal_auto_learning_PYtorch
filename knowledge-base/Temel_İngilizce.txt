@@ -1,0 +1,6 @@
+# Temel İngilizce
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Temel%20%C4%B0ngilizce
+# Çekilme: 2026-02-28T12:42:22.953Z
+############################################################
+Temel İngilizce (Basic English), dilbilimci Charles Kay Ogden tarafından geliştirilen, İngilizcenin uluslararası alanda öğrenilebilirliğini kolaylaştırmak için geliştirilen 850 temel İngilizce kelimeleridir.

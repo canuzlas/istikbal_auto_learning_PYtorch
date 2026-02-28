@@ -1,0 +1,12 @@
+# Polimeraz
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Polimeraz
+# Çekilme: 2026-02-28T12:45:17.139Z
+############################################################
+Bir polimeraz (EC 2.7.7.6/7/19/48/49), merkezî işlevi RNA ve DNA gibi nükleik asit polimerleri ile ilgili olan bir enzimdir. Bir polimerazın esas fonksiyonu, mevcut bir DNA veya RNA kalıbı kullanarak, ikileşme veya transkripsiyon süreci içinde, yeni bir DNA veya RNA'nın polimerizasyonudur. Bu enzimler, bir grup başka enzim veya protein eşliğinde, çözeltide bulunan nükleotitleri alırlar ve baz eşleşme etkileşimlerinden yararlanarak, bir polinükleotit iplikçiğin karşısında yeni bir polinükleotit iplikçiğinin sentezini katalizler.
+Başka biyopolimerlerin oluşumunu katalizleyen enzimlere de polimeraz denmemesi tarihsel bir tutarsızlıktır.
+Termofilik bir bakteri olan Thermus aquaticus'a ait Taq DNA polimerazı (PDB 1BGX, EC 2.7.7.7) özellikle büyük bir ticari öneme sahiptir, çünkü moleküler biyolojide sıkça kullanılan polimeraz zincir reaksiyonunda kullanılır.
+Rekombinant DNA teknolojisinde sık kullanıldıklarından dolayı iyi bilinen diğer polimerazdan bazıları şunlardır:
+
+Terminal Deoksinükleotidil Transferaz, antikor zincirlerine çeşitlilik sağlar.
+Ters Transkriptaz, HIV gibi retrovirüsler tarafından kullanılan bir enzimdir. Viral RNA zincirinden onu tamamlayıcı olan bir DNA zinciri sentezlenmesini sağlar, bu da konak hücrenin kromozomuna entegre olur. Bu enzim antiviral ilaçların başlıca hedeflerindendir.

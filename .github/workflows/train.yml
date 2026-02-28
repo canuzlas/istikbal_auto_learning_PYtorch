@@ -1,0 +1,184 @@
+name: İstikbal AI — CI/CD Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Eylem seçin"
+        required: true
+        default: "test"
+        type: choice
+        options:
+          - test
+          - train-tokenizer
+          - train-model
+          - train-full
+      epochs:
+        description: "Epoch sayısı (eğitim için)"
+        required: false
+        default: "50"
+        type: string
+      instance_type:
+        description: "AWS instance tipi"
+        required: false
+        default: "g4dn.xlarge"
+        type: choice
+        options:
+          - g4dn.xlarge
+          - p3.2xlarge
+
+env:
+  PYTHON_VERSION: "3.11"
+  AWS_REGION: "eu-central-1"
+
+jobs:
+  # ─── Lint ve Test ──────────────────────────────────────────
+  lint-test:
+    name: 🧪 Lint & Test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 🐍 Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: "pip"
+
+      - name: 📦 Bağımlılıkları kur
+        run: |
+          pip install --upgrade pip
+          pip install -r core-model/requirements.txt
+          pip install flake8 pytest
+
+      - name: 🔍 Lint kontrolü
+        run: |
+          flake8 core-model/ --max-line-length=120 --ignore=E501,W503,E402 --count
+
+      - name: 🧪 Tokenizer import testi
+        run: |
+          cd core-model
+          python3 -c "from tokenizer import IstikbalTokenizer; print('✅ Tokenizer import başarılı')"
+
+      - name: 🧪 Model import testi
+        run: |
+          cd core-model
+          python3 -c "from model import IstikbalModel; print('✅ Model import başarılı')"
+
+      - name: 🧪 Config doğrulama
+        run: |
+          cd core-model
+          python3 -c "
+          from config import MODEL_CONFIG, TRAINING_CONFIG, TOKENIZER_CONFIG
+          assert MODEL_CONFIG['vocab_size'] > 0
+          assert TRAINING_CONFIG['batch_size'] > 0
+          assert TRAINING_CONFIG['grad_accumulation_steps'] > 0
+          print('✅ Config doğrulandı')
+          print(f'   vocab_size: {MODEL_CONFIG[\"vocab_size\"]}')
+          print(f'   batch_size: {TRAINING_CONFIG[\"batch_size\"]}')
+          print(f'   grad_accum: {TRAINING_CONFIG[\"grad_accumulation_steps\"]}')
+          "
+
+  # ─── AWS Eğitim ──────────────────────────────────────────
+  train-aws:
+    name: 🏋️ AWS Eğitim
+    needs: lint-test
+    if: github.event_name == 'workflow_dispatch' && github.event.inputs.action != 'test'
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 🔐 AWS kimlik doğrulama
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: 🐳 ECR Login
+        id: ecr-login
+        uses: aws-actions/amazon-ecr-login@v2
+
+      - name: 🏗️ Docker image oluştur
+        run: |
+          ECR_REGISTRY=${{ steps.ecr-login.outputs.registry }}
+          ECR_REPO=istikbal-ai
+          IMAGE_TAG=${{ github.sha }}
+
+          docker build -t $ECR_REGISTRY/$ECR_REPO:$IMAGE_TAG .
+          docker push $ECR_REGISTRY/$ECR_REPO:$IMAGE_TAG
+
+          echo "IMAGE_URI=$ECR_REGISTRY/$ECR_REPO:$IMAGE_TAG" >> $GITHUB_ENV
+
+      - name: 🚀 EC2 eğitim başlat
+        run: |
+          ACTION=${{ github.event.inputs.action }}
+          EPOCHS=${{ github.event.inputs.epochs }}
+          INSTANCE=${{ github.event.inputs.instance_type }}
+
+          echo "🖥️  Instance: $INSTANCE"
+          echo "📋 Eylem: $ACTION"
+          echo "🔄 Epoch: $EPOCHS"
+
+          # EC2 instance başlatma komutu
+          INSTANCE_ID=$(aws ec2 run-instances \
+            --image-id ami-0c55b159cbfafe1f0 \
+            --instance-type $INSTANCE \
+            --key-name istikbal-training \
+            --security-group-ids ${{ secrets.AWS_SG_ID }} \
+            --subnet-id ${{ secrets.AWS_SUBNET_ID }} \
+            --iam-instance-profile Name=istikbal-ec2-role \
+            --tag-specifications "ResourceType=instance,Tags=[{Key=Name,Value=istikbal-training-${{ github.run_id }}},{Key=Project,Value=istikbal-ai}]" \
+            --user-data "$(cat <<'EOF'
+          #!/bin/bash
+          set -ex
+
+          # Docker kurulumu
+          yum update -y
+          yum install -y docker
+          systemctl start docker
+
+          # NVIDIA Container Toolkit
+          curl -fsSL https://nvidia.github.io/libnvidia-container/stable/rpm/nvidia-container-toolkit.repo | \
+            tee /etc/yum.repos.d/nvidia-container-toolkit.repo
+          yum install -y nvidia-container-toolkit
+          nvidia-ctk runtime configure --runtime=docker
+          systemctl restart docker
+
+          # Eğitimi başlat
+          docker run --gpus all \
+            -e EPOCHS=${EPOCHS} \
+            -e ACTION=${ACTION} \
+            ${IMAGE_URI} \
+            bash -c "
+              if [ \$ACTION = 'train-tokenizer' ]; then
+                python3 tokenizer.py --train
+              elif [ \$ACTION = 'train-model' ]; then
+                python3 train.py --epochs \$EPOCHS --compile
+              elif [ \$ACTION = 'train-full' ]; then
+                python3 tokenizer.py --train && python3 train.py --epochs \$EPOCHS --compile
+              fi
+            "
+
+          # Checkpoint'ları S3'e yükle
+          aws s3 sync /app/checkpoints/ s3://istikbal-ai-checkpoints/$(date +%Y%m%d_%H%M%S)/
+
+          # Instance'ı kapat
+          shutdown -h now
+          EOF
+          )" \
+            --query 'Instances[0].InstanceId' --output text)
+
+          echo "🖥️  Instance başlatıldı: $INSTANCE_ID"
+          echo "INSTANCE_ID=$INSTANCE_ID" >> $GITHUB_ENV
+
+      - name: 📊 Eğitim durumu
+        run: |
+          echo "✅ Eğitim instance başlatıldı: ${{ env.INSTANCE_ID }}"
+          echo "📋 Eğitim tamamlandığında checkpoint'lar S3'e yüklenecek"
+          echo "🖥️  Eğitim bitince instance otomatik kapanacak"

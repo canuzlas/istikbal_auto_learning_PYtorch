@@ -1,0 +1,7 @@
+# Kenshi (video oyunu)
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Kenshi%20(video%20oyunu)
+# Çekilme: 2026-02-28T12:37:12.237Z
+############################################################
+Kenshi, Windows için Lo-Fi Games tarafından geliştirilip 6 Aralık 2018'de yayınlanan bir rol yapma video oyunudur. Oyun, doğrusal bir hikâyeye odaklanmak yerine oyuncuya kendi dünyasında istediklerini yapma özgürlüğü tanıyan sandbox türünde bir yapımdır. Küçük bir ekip tarafından geliştirilen Kenshi, ilk iki yıl boyunca sadece tek bir kişi tarafından geliştirilmekteydi.
+Kıyamet sonrası bir ortamda geçen Kenshi, oyuncuların hırsız, tüccar gibi sayısız role bürünmesine olanak sağlıyor.

@@ -1,0 +1,33 @@
+# Aktiflik (kimya)
+# Kaynak: Wikipedia - Kimya
+# URL: https://tr.wikipedia.org/wiki/Aktiflik%20(kimya)
+# Çekilme: 2026-02-28T12:51:01.210Z
+############################################################
+Aktiflik, kimyasal tepkimelerde elektron (
+
+
+
+
+  e
+
+  −
+
+
+
+
+  {\displaystyle e^{-}}
+
+) alma ve/veya elektron verme isteğine denir. Yarı pil tepkimelerinde elektrotları (anot ve katot) belirlemede kullanılır.
+
+== Metalik aktiflik ==
+Metallerin elektron verme isteğidir. Periyodik cetvelde en aktif metaller 1A grubu elementleridir. Örneğin Lityum(Li), Sodyum(Na) ve Potasyum (K) çok aktif metallerdir. Aşağıda Lityum elementinin yükseltgenme tepkimesi verilmiştir. Lityum yükseltgendiği için indirgendir.
+
+Li → Li 1+ + 1e-
+
+== Ametalik aktiflik ==
+Ametalik aktiflik ametallerin elektron alma isteğidir. Örneğin Flor, İyot ve Brom ametalik aktif elementlerdir.
+
+== Aktifliğin kullanım alanları ==
+Aktiflik, tuz köprüsü devrelerinde anot ve katodun belirlenmesinde kullanılır. Örneğin bir tuz tuz köprüsü devresinde elektrotlarda gerilimin yani voltajın yüksek olduğu tarafta yükselgenme anotta gerçekleşir.
+
+== Kaynakça ==

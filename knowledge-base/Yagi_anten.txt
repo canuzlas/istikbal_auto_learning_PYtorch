@@ -1,0 +1,6 @@
+# Yagi anten
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Yagi%20anten
+# Çekilme: 2026-02-28T04:21:37.403Z
+############################################################
+Yagi anten, bir hattaki çoklu paralel elemanlardan oluşan, genellikle metal çubuklardan yapılmış yarı dalga dipollerden oluşan yönlü bir antendir. Yagi antenler, bir reflektör ve bir veya daha fazla direktör olmak üzere verici veya alıcıya bir iletim hattı ile bağlı tek bir tahrikli elemandan ve verici veya alıcıya bağlı olmayan ek parazit unsurlardan oluşur. 1926'da Japonya'da Tohoku İmparatorluk Üniversitesi'nden Shintaro Uda ve Hidetsugu Yagi tarafından icat edilmiştir.

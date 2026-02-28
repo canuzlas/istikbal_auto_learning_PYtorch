@@ -1,0 +1,10 @@
+# Şah Atı Açılışı
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/%C5%9Eah%20At%C4%B1%20A%C3%A7%C4%B1l%C4%B1%C5%9F%C4%B1
+# Çekilme: 2026-02-28T04:47:26.675Z
+############################################################
+Şah Atı Açılışı, şu hamlelerle başlayan bir satranç açılışıdır:
+
+1.e4 e5
+2.Af3
+Beyazın ikinci hamlesi e piyonuna saldırır. Siyah genellikle bunu 2...Ac6 ile savunur. Alternatif savunmalar arasında en önemlileri Petrov Savunması (2...Af6) ve Philidor Savunması'dır (2...d6).

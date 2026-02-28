@@ -1,0 +1,9 @@
+# Kaymazlık koşulu
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Kaymazl%C4%B1k%20ko%C5%9Fulu
+# Çekilme: 2026-02-28T04:27:54.468Z
+############################################################
+Akışkanlar dinamiğinde, kaymazlık koşulu (İngilizce: no-slip condition), bir viskoz akışkanın hareketinin incelenmesinde, akışkanın sınırlarındaki hızının bu sınırı oluşturan sıvı ya da katının hızına eşit olmasını zorunlu kılan bir sınır koşuludur.
+Bu sınır koşulu ilk olarak, ünlü boru akışı deneylerini gerçekleştirirken bu davranışı gözlemleyen Osborne Reynolds tarafından önerilmiştir. Bu sınır koşulunun biçimi, bir Dirichlet sınır koşulu örneğidir.
+Akışkanlar mühendisliği ile ilgili çoğu akışta, kaymazlık koşulu genellikle katı sınırlarda kullanılır. Bu koşul, Newtoncul olmayan davranış sergileyen sistemlerde sıklıkla başarısız olur.
+Bu koşulun başarısız olduğu akışkanlar arasında mayonez veya erimiş peynir gibi yüksek yağ içeriğine sahip yaygın gıda maddeleri bulunur.

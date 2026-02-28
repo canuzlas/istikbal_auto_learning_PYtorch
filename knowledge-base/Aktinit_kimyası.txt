@@ -1,0 +1,39 @@
+# Aktinit kimyası
+# Kaynak: Wikipedia - Kimya
+# URL: https://tr.wikipedia.org/wiki/Aktinit%20kimyas%C4%B1
+# Çekilme: 2026-02-28T12:51:01.955Z
+############################################################
+Aktinit kimyası (veya aktinoid kimyası), aktinitlerin süreçlerini ve moleküler sistemlerini araştıran nükleer kimyanın ana dallarından biridir. Aktinitler, isimlerini grup 3 elementi olan aktinyumdan alır. Resmi olmayan kimyasal sembol An, aktinit kimyasının genel tartışmalarında herhangi bir aktinide atıfta bulunmak için kullanılır. Aktinidlerin biri hariç tümü, 5f elektron kabuğunun doldurulmasına karşılık gelen f blok elementleridir. Bir d-blok elementi olan lavrensiyum da genellikle bir aktinit olarak kabul edilir. Lantanitlerle karşılaştırıldığında, yine çoğunlukla f-blok elementleri, aktinitler çok daha değişken değerlik gösterirler. Aktinid serisi, aktiniyumdan lavrensiyuma kadar atom numaraları 89 ile 103 arasında değişen 15 metalik kimyasal elementi kapsar.
+
+== Ana dallar ==
+
+=== Organik Aktinid kimyası ===
+Organogeçiş metali kimyasının (1955'ten günümüze) nispeten erken çiçeklenmesinin aksine, aktinitin organometalik kimyası ile ilgili gelişimi büyük ölçüde son 15 yıl içinde gerçekleşmiştir. Bu dönemde, organometalik bilimi çiçek açtı ve şimdi aktinitlerin zengin, karmaşık ve oldukça bilgilendirici bir organometalik kimyaya sahip olduğu açıklık kazanmıştır. D-blok elemanlarıyla ilgi çekici paralellikler ve keskin farklılıklar ortaya çıkmıştır. Aktinitler, organik aktif grupları koordine edebilir veya kovalent bağlarla karbona bağlanabilir.
+
+=== Aktinitlerin termodinamiği ===
+Aktinit elementleri ve bunların bileşikleri için doğru termodinamik miktarların elde edilmesi gerekliliği, Manhattan Projesi'nin başlangıcında, kendini adamış bir bilim insanı ve mühendis ekibinin nükleer enerjiyi askeri amaçlarla kullanma programını başlatmasıyla kabul edildi. İkinci Dünya Savaşı'nın sona ermesinden bu yana, hem temel hem de uygulamalı hedefler, aktinit termodinamiğinin daha fazla araştırılmasını motive etmiştir.
+
+=== Nanoteknoloji ve aktinitlerin supramoleküler kimyası ===
+Nanoteknolojide lantanitlerin benzersiz özelliklerini kullanma olasılığı gösterilmiştir. Ftalosiyaninler, porfirinler, naftalosiyaninler ile lantanit bileşiklerinin lineer ve lineer olmayan optik özelliklerinin ve bunların analoglarının çözeltilerde ve yoğunlaştırılmış halde ortaya çıkışı ve bunlara dayalı olarak yeni malzemeler elde etme beklentileri tartışılmaktadır. Lantanitlerin ve bileşiklerinin elektronik yapısı ve özelliklerine, yani optik ve manyetik özelliklere, elektronik ve iyonik iletkenliğe ve dalgalanan değerliklere göre moleküller sınıflandırılır.
+
+=== Aktinitlerin biyolojik ve çevresel kimyası ===
+Genel olarak, yüksek ateşli uranyum dioksit ve karışık oksit (MOX) yakıtı gibi sindirilen çözünmeyen aktinit bileşikleri, vücut tarafından çözünemedikleri ve emilemeyecekleri için sindirim sisteminden çok az etki ile geçmektedir. Bununla birlikte, solunan aktinit bileşikleri, akciğerlerde kaldıkları ve akciğer dokusunu ışınladıkları için daha zararlı olacaktır. Sindirilen Düşük ateşli oksitler ve nitrat gibi çözünür tuzlar kan dolaşımına emilebilir. Solunurlarsa katının çözünmesi ve akciğerleri terk etmesi mümkündür. Bu nedenle, çözünür form için akciğerlere verilen doz daha düşük olacaktır.
+Radon ve radyum aktinit değildir - ikisi de uranyum bozunmasının radyoaktif kızlarıdır. Biyolojilerinin ve çevresel davranışlarının yönleri, çevredeki radyumda tartışılmaktadır.
+
+Hindistan'da, özellikle Tamil Nadu kıyı bölgelerinde, Batı ve Doğu kıyı kumul kumlarının plaser yataklarında monazit şeklinde büyük miktarda toryum cevheri bulunabilir. Bu bölgenin sakinleri, dünya ortalamasının on katı kadar doğal olarak oluşan bir radyasyon dozuna maruz kalmaktadır.
+Toryum, karaciğer kanseri ile ilişkilendirilmiştir. IGeçmişte toria (toryum dioksit) tıbbi X-ray radyografisi için bir kontrast maddesi olarak kullanılıyordu, ancak kullanımı durduruldu. Thorotrast adı altında satıldı.
+Uranyum, arsenik veya molibden kadar bol miktarda bulunmaktadır. Fosfat kaya yatakları gibi bazı maddelerde ve uranyumca zengin cevherlerdeki linyit ve monazit kumları gibi minerallerde önemli konsantrasyonlarda uranyum oluşur. Uranyum(VI) çözünür karbonat kompleksleri oluşturduğundan, deniz suyu ağırlıkça milyarda yaklaşık 3,3 kısım uranyum içermektedir. Uranyumun deniz suyundan çıkarılması, elementi elde etmenin bir yolu olarak kabul edilmiştir. Uranyumun çok düşük özgül aktivitesi nedeniyle, canlılar üzerindeki kimyasal etkileri, radyoaktivitesinin etkilerinden genellikle daha ağır basabilir.
+Plütonyum, diğer aktinitlerde olduğu gibi, kolayca bir plütonyum dioksit (plütonil) ve çekirdeğinden (PuO2) oluşur.Çevrede, bu plütonil çekirdeği karbonatla ve diğer oksijen parçalarıyla (OH−, NO-2, NO-3, and SO2-4) kolayca kompleks oluşturarak toprağa düşük afinitelerle kolayca hareket edebilen yüklü kompleksler oluşturur.
+
+== Nükleer reaksiyonlar ==
+Nükleer fisyon için bazı erken kanıtlar, nötron ışınlanmış uranyumdan izole edilen kısa ömürlü bir baryum radyoizotopunun oluşumudur. O zamanlar, radyumun izolasyonuna yardımcı olmak için bir baryum sülfat taşıyıcı çökeltisi kullanmak standart radyokimyasal uygulama olduğu için, bunun yeni bir radyum izotopu olduğu düşünülüyordu.
+
+== PUREX ==
+PUREX işlemi, diğer bileşenlerden öncelikle uranyum ve plütonyumu birbirinden bağımsız olarak çıkarmak için kullanılmış nükleer yakıtı yeniden işlemek için kullanılan sıvı-sıvı ekstraksiyon iyon değiştirme yöntemidir. Mevcut seçim yöntemi, nitrik asitten hem uranyum hem de plütonyumu çıkarmak için bir tributil fosfat/hidrokarbon karışımı kullanan PUREX sıvı-sıvı ekstraksiyon işlemini kullanmaktır. Bu ekstraksiyon nitrat tuzlarındandır ve bir solvasyon mekanizması olarak sınıflandırılır. Örneğin, bir nitrat ortamında bir ekstraksiyon ajanı (S) ile plütonyumun ekstraksiyonu aşağıdaki reaksiyonla gerçekleştirilir.
+
+Pu4+(suda) + 4 NO-3(suda) + 2 S(organik) → [Pu(NO3)4S2](organik)
+Metal katyon, nitratlar ve tributil fosfat arasında bir kompleks bağ oluşur ve iki nitrat ve iki trietil fosfat ile bir dioksouranyum(VI) kompleksinin model bir bileşiği X-ışını kristalografisi ile karakterize edilmiştir. Çözünme adımından sonra ince çözünmeyen katıların çıkarılması normaldir, aksi takdirde sıvı-sıvı arayüzünü değiştirerek solvent ekstraksiyon sürecini bozarlar. İnce bir katının varlığının bir emülsiyonu stabilize edebildiği bilinmektedir. Emülsiyonlar genellikle solvent ekstraksiyon topluluğunda üçüncü aşamalar olarak adlandırılır.
+Gazyağı gibi bir hidrokarbon çözücü içinde %30 tributil fosfattan (TBP) oluşan organik bir çözücü, kalan diğer fisyon ürünlerinden UO2(NO3)2·2TBP kompleksleri olarak uranyumu ve benzer kompleksler olarak plütonyumu çıkarmak için kullanılır. Transuranyum elementleri americium ve curium da sulu fazda kalır. Organik çözünür uranyum kompleksinin doğası bazı araştırmaların konusu olmuştur. Nitrat ve trialkil fosfatlar ve fosfin oksitler ile bir dizi uranyum kompleksi karakterize edilmiştir.
+Plütonyum, kerosen çözeltisinin, plütonyumu seçici olarak +3 oksidasyon durumuna indirgeyen sulu demir sülfamat ile işlenmesiyle uranyumdan ayrılır. The plutonium passes into the aqueous phase. Plütonyum sulu faza geçer. Uranyum, yaklaşık bir konsantrasyonda nitrik asit içine geri ekstraksiyon yoluyla kerosen çözeltisinden sıyrılır.
+
+== Kaynakça ==

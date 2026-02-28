@@ -1,0 +1,58 @@
+# ─── İstikbal AI — .gitignore ────────────────────────────────
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# PyTorch Checkpoints (büyük dosyalar)
+core-model/checkpoints/*.pt
+core-model/checkpoints/backup/
+
+# Tokenizer verileri (yeniden eğitilebilir)
+core-model/tokenizer_data/*.json
+
+# ChromaDB
+knowledge-base/.chroma_db/
+
+# Node.js
+node_modules/
+data-pipeline/node_modules/
+npm-debug.log*
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+logs/
+
+# Docker
+.docker/
+
+# Temp
+tmp/
+.tmp/
+
+# Dedup hashes
+data-pipeline/.dedup_hashes.json

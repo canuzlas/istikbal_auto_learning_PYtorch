@@ -1,0 +1,470 @@
+# Radyatif transfer
+# Kaynak: Wikipedia - Astronomi
+# URL: https://tr.wikipedia.org/wiki/Radyatif%20transfer
+# Çekilme: 2026-02-28T12:47:35.384Z
+############################################################
+Radyatif transfer elektromanyetik radyasyon formunda fiziksel bir enerji transferi olayıdır. Radyasyon bir ortam boyunca yayılırken
+absorbsiyon, emisyon ve saçılma işlemlerinden etkilenir. Işınım Taşınım Denklemi bu etkileşimleri matematiksel olarak tanımlar. Radyatif Transfer Denklemi optik, astrofizik, atmosfer bilimi ve uzaktan algılama gibi çok çeşitli konularda uygulanmaktadır. Radyatif Transfer Denkleminin (RTD) analitik çözümleri basit durumlar için mevcuttur, ancak daha gerçekçi ortamlar için karmaşık çoklu saçılma parametreleri ile sayısal yöntemler gereklidir. Bu makale büyük ölçüde radyasyon dengesinin durumuna odaklanmıştır.
+
+== Tanımlar ==
+Bir radyasyon alanını tanımlayan temel miktara radyometrik terimlerle spektral radyasyon denir. (diğer alanlarda buna genellikle spesifik şiddet denir). Birim zamandan, birim frekans aralığında,
+
+
+
+  d
+  a
+
+
+
+  {\displaystyle da\,}
+
+ gibi bir yüzeyden yayınlanıp,
+
+
+
+  d
+  Ω
+
+
+  {\textstyle d\Omega }
+
+ katı açısı içerisinde ilerleyerek
+
+
+
+  d
+
+  a
+  ′
+
+
+
+
+  {\displaystyle da'\,}
+
+gibi bir yüzeye giren enerji niceliğine spesifik şiddet denir.
+Radyometrik terimlerle, geçit, her bir uzamsal yönde, her bir uzamsal doğrultuda iki duyunun her birine yayılan enerji miktarı ile, birim zaman başına, kaynak geçişi yüzeyinin birim alanı başına, bir mesafedeki birim katı açısına göre, birim dalga boyu aralığı dikkate alınır. (o an için polarizasyon dikkate alınmaz.)
+Spesifik şiddeti
+
+
+
+
+  I
+
+  ν
+
+
+
+
+  {\displaystyle I_{\nu }}
+
+,katı açı
+
+
+
+  d
+  Ω
+
+
+  {\displaystyle d\Omega }
+
+ yayınlandığı yüzey
+
+
+
+  d
+  a
+
+
+
+  {\displaystyle da\,}
+
+, radyasyonun yayınlandığı nokta
+
+
+
+
+  r
+
+
+
+  {\displaystyle \mathbf {r} }
+
+, radyasyonun katı açı içindeki yayınlanma doğrultusu
+
+
+
+
+
+
+
+  n
+
+  ^
+
+
+
+
+
+  {\displaystyle {\hat {\mathbf {n} }}}
+
+, zamandaki değişim
+
+
+
+  d
+  t
+
+
+
+  {\displaystyle dt\,}
+
+, frekans aralığında
+
+
+
+  ν
+
+
+
+  {\displaystyle \nu \,}
+
+ için
+
+
+
+  ν
+  +
+  d
+  ν
+
+
+
+  {\displaystyle \nu +d\nu \,}
+
+ yazılır.
+
+
+
+
+  d
+
+  E
+
+  ν
+
+
+  =
+
+  I
+
+  ν
+
+
+  (
+
+  r
+
+  ,
+
+
+
+
+  n
+
+  ^
+
+
+
+  ,
+  t
+  )
+  cos
+  ⁡
+  θ
+
+  d
+  ν
+
+  d
+  a
+
+  d
+  Ω
+
+  d
+  t
+
+
+  {\displaystyle dE_{\nu }=I_{\nu }(\mathbf {r} ,{\hat {\mathbf {n} }},t)\cos \theta \ d\nu \,da\,d\Omega \,dt}
+
+
+
+
+
+  θ
+
+
+  {\displaystyle \theta }
+
+ (teta açısı) birim yönü vektörünün açısıdır
+
+
+
+
+
+
+
+  n
+
+  ^
+
+
+
+
+
+  {\displaystyle {\hat {\mathbf {n} }}}
+
+ alan elemanına normal yapar. cos
+
+
+
+  θ
+
+
+  {\displaystyle \theta }
+
+ ile iz düşümüyle oluşacak açı farkının düzeltmesi yapılmış olur. Spektral ışıma birimlerinin enerji / zaman / alan / katı açı / frekans olduğu görülür. MKS birimlerinde bu W · m −2 · sr −1 · Hz −1 olacaktır.
+
+== Radyatif Transfer Denklemi ==
+Radyatif transfer denklemi basitçe bir radyasyon demeti bir katı açı içerisinde ilerledikçe absorbsiyon enerjisini kaybettiğini, emisyon işlemi ile enerji kazandığını ve saçılma yoluyla enerjiyi yeniden dağıttığını söylüyor. Termodinamik, soğurulan absorbsiyon enerjisi kadar emisyonun olması gerektiğini söyler. Radyatif Transfer Denkleminin diferansiyel şekli:
+
+
+
+
+
+
+  1
+  c
+
+
+
+
+  ∂
+
+  ∂
+  t
+
+
+
+
+  I
+
+  ν
+
+
+  +
+
+
+
+  Ω
+  ^
+
+
+
+  ⋅
+  ∇
+
+  I
+
+  ν
+
+
+  +
+  (
+
+  k
+
+  ν
+  ,
+  s
+
+
+  +
+
+  k
+
+  ν
+  ,
+  a
+
+
+  )
+
+  I
+
+  ν
+
+
+  =
+
+  j
+
+  ν
+
+
+  +
+
+
+  1
+
+  4
+  π
+
+
+
+
+  k
+
+  ν
+  ,
+  s
+
+
+
+  ∫
+
+  Ω
+
+
+
+  I
+
+  ν
+
+
+  d
+  Ω
+
+
+  {\displaystyle {\frac {1}{c}}{\frac {\partial }{\partial t}}I_{\nu }+{\hat {\Omega }}\cdot \nabla I_{\nu }+(k_{\nu ,s}+k_{\nu ,a})I_{\nu }=j_{\nu }+{\frac {1}{4\pi }}k_{\nu ,s}\int _{\Omega }I_{\nu }d\Omega }
+
+
+
+
+
+  c
+
+
+  {\displaystyle c}
+
+ ışığın hızı,
+
+
+
+
+  j
+
+  ν
+
+
+
+
+  {\displaystyle j_{\nu }}
+
+ emisyon katsayısı,
+
+
+
+
+  k
+
+  ν
+  ,
+  s
+
+
+
+
+  {\displaystyle k_{\nu ,s}}
+
+ saçılma opasitesi,
+
+
+
+
+  k
+
+  ν
+  ,
+  a
+
+
+
+
+  {\displaystyle k_{\nu ,a}}
+
+ absorbsiyon opasitesi ve
+
+
+
+
+
+  1
+
+  4
+  π
+
+
+
+
+  k
+
+  ν
+  ,
+  s
+
+
+
+  ∫
+
+  Ω
+
+
+
+  I
+
+  ν
+
+
+  d
+  Ω
+
+
+  {\displaystyle {\frac {1}{4\pi }}k_{\nu ,s}\int _{\Omega }I_{\nu }d\Omega }
+
+ terimi, genel bir ifadeyle diğer yönlerden bir yüzeye saçılan radyasyonu temsil eder.
+
+Emilim/Soğurma/Absorbsiyon (elektromanyetik radyasyon)
+Atomik çizgi spektrumları
+Beer-Lambert yasası
+Emisyon/Yayılım
+Atmosferik radyasyon transfer kodlarının listesi
+Saçılma
+Biyolojik dokuda foton taşınımı için ışıma aktarım denklemi ve difüzyon teorisi
+Spektral Radyans
+Spesifik Şiddet
+Vektör ışınımı transferi
+
+== Kaynakça ==
+
+== Daha Fazlası ==
+Theory of Stellar Atmospheres, An Introduction to Astrophysical Non-equilibrium Quantitative Spectroscopic Analysis. Princeton University Press. 2015. s. 944. ISBN 9780691163291.
+Radiative Transfer. Dover Publications Inc. 1960. s. 393. ISBN 978-0-486-60590-6.
+Radiative Transfer in Scattering and Absorbing Atmospheres: Standard Computational Procedures. A. Deepak Publishing. 1985. s. 583. ISBN 978-0-12-451451-5.
+A First Course in Atmospheric Radiation (2. bas.). Sundog Publishing (Madison, Wisconsin). 2006. ISBN 978-0-9729033-1-8.
+Foundations of Radiation Hydrodynamics. Dover Publications, Inc. 1984. ISBN 978-0-486-40925-2.
+Radiative Processes in Astrophysics. Wiley-Interscience. 1985. ISBN 978-0-471-82759-7.
+Radiative Transfer in the Atmosphere and Ocean. Cambridge University Press. 1999. ISBN 978-0-521-40124-1.
+Fundamentals of Atmospheric Radiation: an Introduction with 400 Problems. John Wiley & Sons. 2006. ISBN 978-3-527-40503-9.
+Principles of Planetary Climate. Cambridge University Press. 2010. ISBN 9780521865562.

@@ -1,0 +1,19 @@
+# Bağlı liste
+# Kaynak: Wikipedia - Bilgisayar_bilimi
+# URL: https://tr.wikipedia.org/wiki/Ba%C4%9Fl%C4%B1%20liste
+# Çekilme: 2026-02-28T04:26:43.010Z
+############################################################
+Bağlı liste, her elemanın bir değerinin yanında bir de referans içerdiği veri yapısıdır.
+
+Bağlı listeler en basit ve en çok kullanılan veri yapılarındandır. Yığın, kuyruk gibi diğer soyut veri yapılarını gerçeklemek için sıklıkla kullanılır. Bağlı listeler pek çok programlama dili ile uygulanabilir. Lisp ve Scheme gibi dillerin içinde bağlı liste veri yapısı gömülü olarak vardır. 1955 yılında Allen Newell, Cliff Shaw ve Herbert Simon tarafından geliştirilmiştir.
+
+== Avantajları ==
+Bağlı liste bir dinamik veri yapısıdır ve programın çalışması sırasında büyüyüp küçülebilir.
+Ekleme ve çıkarma işlemleri, dizilerin aksine kaydırma işlemi gerektirmeden kolayca yapılabilir.
+Yığın ve kuyruk gibi veri yapıları bağlı liste kullanılarak gerçeklenebilir.
+Bağlı liste oluşturulurken bir başlanıç boyutu belirtilmesine gerek yoktur.
+Listenin ortasına veri eklenebilir ya da ortasından veri kaldırılabilir.
+
+== Dezavantajları ==
+Sahip olduğu işaretçiler sebebiyle dizilere göre daha çok hafıza gerektirir.
+Tekli bağlı listede geriye dönüş işlemleri oldukça külfetlidir.

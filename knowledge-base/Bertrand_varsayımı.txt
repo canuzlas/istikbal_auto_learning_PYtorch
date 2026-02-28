@@ -1,0 +1,31 @@
+# Bertrand varsayımı
+# Kaynak: Wikipedia - Matematik
+# URL: https://tr.wikipedia.org/wiki/Bertrand%20varsay%C4%B1m%C4%B1
+# Çekilme: 2026-02-28T04:41:00.344Z
+############################################################
+Sayı teorisinde, Bertrand'ın varsayımı (veya Bertrand Postülatı) n > 3 için n ile 2n-2 arasında en az bir asal sayı olduğunu belirten bir teoremdir.
+
+
+
+
+  n
+  1 için n ile 2n arasında her zaman en az bir asal sayı vardır.
+
+
+
+
+  n
+  <
+  p
+  <
+  2
+  n
+
+
+  {\displaystyle n<p<2n}
+
+
+== Tarihi ==
+Bertrand Postülatı,1845 yılında Bertrand tarafından ortaya atılan ve ilk olarak 1850'de Tchebychev tarafından kanıtlanan bir postülattır.
+
+== Kaynakça ==

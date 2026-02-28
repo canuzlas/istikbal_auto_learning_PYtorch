@@ -1,0 +1,52 @@
+# Biyolojik organizasyon
+# Kaynak: Wikipedia - Biyoloji
+# URL: https://tr.wikipedia.org/wiki/Biyolojik%20organizasyon
+# Çekilme: 2026-02-28T04:42:44.301Z
+############################################################
+Biyolojik organizasyon, indirgemeci bir yaklaşım kullanarak yaşamı tanımlayan karmaşık biyolojik yapıların ve sistemlerin organizasyonudur. Aşağıda ayrıntıları verilen geleneksel hiyerarşi, atomlardan biyosferlere kadar uzanmaktadır. Bu şemanın daha yüksek seviyeleri genellikle ekolojik organizasyon kavramı veya hiyerarşik ekoloji alanı olarak adlandırılır.
+Hiyerarşideki her seviye, organizasyonel karmaşıklıkta bir artışı temsil eder ve her "nesne" öncelikle bir önceki seviyenin temel biriminden oluşur. Organizasyonun arkasındaki temel ilke belirme kavramıdır - hiyerarşik bir seviyede bulunan özellikler ve işlevler daha düşük seviyelerde mevcut değildir ve ilgisizdir.
+Yaşamın biyolojik organizasyonu, başta tıp bilimleri olmak üzere birçok bilimsel araştırma alanı için temel bir öncüldür. Bu gerekli organizasyon derecesi olmadan, çeşitli fiziksel ve kimyasal olayların etkilerinin incelenmesini hastalıklara ve fizyolojiye (vücut işlevi) uygulamak çok daha zor ve muhtemelen imkansız olurdu. Örneğin, beyin belirli hücre türlerinden oluşmasaydı bilişsel ve davranışsal sinirbilim gibi alanlar var olamazdı ve hücresel düzeydeki bir değişikliğin tüm organizmayı etkileyebileceği bilinmeseydi farmakolojinin temel kavramları var olamazdı. Bu uygulamalar ekolojik düzeylere de uzanmaktadır. Örneğin, DDT'nin doğrudan böcek öldürücü etkisi hücre altı düzeyde gerçekleşir, ancak çoklu ekosistemler de dahil olmak üzere daha yüksek düzeyleri etkiler. Teorik olarak, bir atomdaki değişiklik tüm biyosferi değiştirebilir.
+
+== Seviyeler ==
+
+En alt seviyeden en üst seviyeye kadar basit standart biyolojik organizasyon şeması aşağıdaki gibidir:
+
+Daha karmaşık şemalar çok daha fazla seviye içerir. Örneğin, bir molekül elementlerin bir gruplaması olarak görülebilir ve bir atom da atomaltı parçacıklara bölünebilir (bu seviyeler biyolojik organizasyonun kapsamı dışındadır). Her seviye kendi hiyerarşisine de ayrılabilir ve bu biyolojik nesnelerin belirli türleri kendi hiyerarşik şemasına sahip olabilir. Örneğin, genomlar genler hiyerarşisine bölünebilir.
+Hiyerarşideki her seviye daha alt seviyeler tarafından tanımlanabilir. Örneğin, organizma atomik, moleküler, hücresel, histolojik (doku), organ ve organ sistemi seviyeleri de dahil olmak üzere bileşen seviyelerinin herhangi birinde tanımlanabilir. Dahası, hiyerarşinin her seviyesinde, yaşamın kontrolü için gerekli yeni işlevler ortaya çıkar. Bu yeni roller, daha düşük seviyedeki bileşenlerin yapabildiği işlevler değildir ve bu nedenle beliren özellikler olarak adlandırılır.
+Her organizma aynı derecede olmasa da organize olmuştur. Eğer bir organizma ilk etapta dokulardan oluşmuyorsa, histolojik (doku) düzeyde organize olamaz.
+
+== Biyolojik organizasyonun belirişi ==
+Biyolojik organizasyonun erken RNA dünyasında, RNA zincirlerinin Darwin tarafından tasarlandığı şekliyle doğal seçilimin işlemesi için gerekli temel koşulları ifade etmeye başladığı zaman ortaya çıktığı düşünülmektedir: kalıtsallık, tür çeşitliliği ve sınırlı kaynaklar için rekabet. Bir RNA çoğaltıcısının uygunluğu (kişi başına düşen artış oranı) muhtemelen içsel olan (nükleotit dizilimi tarafından belirlenen anlamında) uyarlanabilir kapasitelerin ve kaynakların mevcudiyetinin bir fonksiyonu olacaktır. Üç temel adaptif kapasite (1) orta derecede uygunlukla çoğalma kapasitesi (hem kalıtsallığa hem de tür çeşitliliğine yol açar); (2) çürümeyi önleme kapasitesi ve (3) kaynakları edinme ve işleme kapasitesi olabilir. Bu kapasiteler başlangıçta RNA replikatörlerinin katlanmış konfigürasyonları (bkz. "Ribozim") tarafından belirlenecek ve bu da onların bireysel nükleotit dizilerinde kodlanacaktır. Farklı RNA çoğaltıcıları arasındaki rekabetçi başarı, bu uyarlanabilir kapasitelerin göreceli değerlerine bağlı olacaktır. Daha sonra, daha yeni organizmalar arasında, biyolojik organizasyonun birbirini izleyen seviyelerindeki rekabet başarısı, muhtemelen geniş anlamda, bu adaptif kapasitelerin göreceli değerlerine bağlı olmaya devam etmiştir.
+
+== Temel bilgiler ==
+Ampirik olarak, doğada gözlemlediğimiz (karmaşık) biyolojik sistemlerin büyük bir kısmı hiyerarşik yapı sergilemektedir. Teorik olarak, karmaşıklığın basitlikten evrimleşmek zorunda olduğu bir dünyada karmaşık sistemlerin hiyerarşik olmasını bekleyebilirdik. 1950'lerde gerçekleştirilen sistem hiyerarşileri analizi, 1980'lerden itibaren hiyerarşik ekoloji olarak adlandırılacak bir alanın ampirik temellerini atmıştır.
+Teorik temeller termodinamik ile özetlenmektedir. Biyolojik sistemler fiziksel sistemler olarak modellendiğinde, en genel soyutlamasıyla, kendi kendine organize davranış sergileyen termodinamik açık sistemlerdir ve dağıtıcı yapılar arasındaki küme/alt küme ilişkileri bir hiyerarşi içinde karakterize edilebilir.
+"Yaşamın hiyerarşik örgütlenmesinin" temellerini açıklamanın daha basit ve doğrudan bir yolu, Odum ve diğerleri tarafından "Simon'un hiyerarşi ilkesi" olarak tanıtıldı; Simon, hiyerarşinin "hiyerarşik yapıların istikrarlı olmasının basit bir nedeni olarak, çok çeşitli evrimsel süreçler yoluyla neredeyse kaçınılmaz olarak ortaya çıktığını" vurguladı.
+Bu derin fikri motive etmek için hayali saatçilerle ilgili "benzetmesini" sundu.
+
+== Ayrıca bakınız ==
+Abiyogenez
+Hücre teorisi
+Evrimsel biyoloji
+Gaia hipotezi
+Kendi kendine organizasyon
+Spontan düzen
+Yaşamın evrimsel tarihi kronolojisi
+
+== Kaynakça ==
+
+=== Özel ===
+
+=== Genel ===
+Evans, F. C. (1951), "Ecology and urban areal research", Scientific Monthly, 73
+Evans, F. C. (1956), "Ecosystem as basic unit in ecology", Science, 123 (3208), ss. 1127-8, Bibcode:1956Sci...123.1127E, doi:10.1126/science.123.3208.1127, PMID 17793430
+Huggett, R. J. (1999). "Ecosphere, biosphere, or Gaia? What to call the global ecosystem. ECOLOGICAL SOUNDING". Global Ecology and Biogeography. 8 (6): 425-431. doi:10.1046/j.1365-2699.1999.00158.x. ISSN 1466-822X.
+Jordan, F.; Jørgensen, S. E. (2012), Models of the Ecological Hierarchy: From Molecules to the Ecosphere, ISBN 9780444593962
+Margalef, R. (1975), "External factors and ecosystem stability", Schweizerische Zeitschrift für Hydrologie, cilt 37, ss. 102-117, doi:10.1007/BF02505181
+O'Neill, R. V. (1986), A Hierarchical Concept of Ecosystems, ISBN 0691084378
+Pavé, Alain (2006), "Biological and Ecological Systems Hierarchical organization", Pumain, D. (Ed.), Hierarchy in Natural and Social Sciences, New York, New York: Springer-Verlag, ISBN 978-1-4020-4126-6
+Postlethwait, John H.; Hopson, Janet L. (2006), Modern Biology, Holt, Rinehart and Winston, ISBN 0-03-065178-6
+Pumain, D. (2006), Hierarchy in Natural and Social Sciences, ISBN 978-1-4020-4127-3
+Simon, H. A. (1969), "The architecture of complexity", The Sciences of the Artificial, Cambridge, Massachusetts: MIT Press
+Solomon, Eldra P.; Berg, Linda R.; Martin, Diana W. (2002), Biology (6. bas.), Brooks/Cole, ISBN 0-534-39175-3, LCCN 2001095366
+Wicken, J. S.; Ulanowicz, R. E. (1988), "On quantifying hierarchical connections in ecology", Journal of Social and Biological Systems, 11 (3), ss. 369-377, doi:10.1016/0140-1750(88)90066-8

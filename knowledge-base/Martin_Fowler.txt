@@ -1,0 +1,7 @@
+# Martin Fowler
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Martin%20Fowler
+# Çekilme: 2026-02-28T12:45:52.672Z
+############################################################
+Martin Fowler (1963 doğumlu), nesne yönelimli analiz ve tasarım, UML, kalıplar ve ekstrem programlama dahil çevik yazılım geliştirme metodolojilerinde uzmanlaşmış, yazılım geliştirme konusunda İngiliz bir yazılım geliştiricisi, uluslararası konuşmacı ve yazardır.
+1999 tarihli Refactoring adlı kitabı, kod yeniden düzenleme uygulamasını popüler hale getirdi. 2004 yılında mimari bir model olan Sunum Modeli'ni (PM) tanıttı.

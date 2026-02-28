@@ -1,0 +1,6 @@
+# Tam yansıma
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Tam%20yans%C4%B1ma
+# Çekilme: 2026-02-28T04:35:53.084Z
+############################################################
+Toplam iç yansıma, ışığın kırılma indisi yüksek bir ortamdan düşük bir ortama geçerken 90 derece bir açıya eşit açıda kırılmasına verilen addır. Bu durumda gelen ışık tamamen geldiği ortama geri döner. Bu yöntem sayesinde ışık kayıpsız bir şekilde istenilen bölgede saklanılabilir.

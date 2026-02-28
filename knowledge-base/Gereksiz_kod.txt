@@ -1,0 +1,7 @@
+# Gereksiz kod
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Gereksiz%20kod
+# Çekilme: 2026-02-28T04:29:11.575Z
+############################################################
+Gereksiz kod (İngilizce: redundant code), bir programlama terimi olup bir sebepten dolayı gereksiz olup kaynak veya derlenmiş koda denir. Bu kod hiçbir zaman yürütülmemektedir. Çoğu zaman bu koda erişilmez kod da denir. Ayrıca yürütülmesine rağmen dışarıda bir etkisi görünmeyen, yani çıktısını değiştirmeyen koda da gereksiz kod denmektedir. Bu tür koda ölü kod da denmektedir.
+Bir NOP işlemi, kasten eklenmiş gereksiz kod olarak görülebilir. Komut kümesinin akışını durdurmak için eklenen bir geçikmedir. Deklarasyonu yapılan, fakat kullanılmayan kimlikleyicilere sıkça gereksiz tanımlama denmektedir. Fakat bazı durumlarda bir NOP, zamanlama döngüleri oluşturmak için zaman "israf etmek" için kullanılır.

@@ -1,0 +1,7 @@
+# Scytale
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Scytale
+# Çekilme: 2026-02-28T12:47:45.478Z
+############################################################
+Kriptografide, bir scytale veya sarmal şifreleme (/ˈskɪtəliː/; ayrıca skytale olarak da çevrilir, Grekçe: σκυτάλη skutálē "baton, silindir", ayrıca Grekçe: σκύταλον skútalon), yer değiştirme (transpozisyon) şifrelemesi gerçekleştirmek için kullanılan, üzerine bir mesajın yazıldığı parşömen şeridi sarılı bir silindirden oluşan bir araçtır. Eski Yunanların ve özellikle de Spartalıların bu şifreyi askeri seferler sırasında iletişim kurmak için kullandıkları söylenir.
+Alıcı, mesajı okumak için parşömenin sarıldığı çap ile aynı çapta bir çubuk kullanır.

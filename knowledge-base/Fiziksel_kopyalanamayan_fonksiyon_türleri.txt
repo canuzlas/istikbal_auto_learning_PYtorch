@@ -1,0 +1,65 @@
+# Fiziksel kopyalanamayan fonksiyon türleri
+# Kaynak: Wikipedia - Fizik
+# URL: https://tr.wikipedia.org/wiki/Fiziksel%20kopyalanamayan%20fonksiyon%20t%C3%BCrleri
+# Çekilme: 2026-02-28T04:42:10.055Z
+############################################################
+Fiziksel kopyalanamayan fonksiyon (FKF), çözülmesi kolay fakat tahmin edilmesi oldukça zor olan bir fonksiyonun fiziksel bir yapıda şekillendiği bir oluşumdur.
+Bütün FKF'ler sıcaklık, gerilim, elektromanyetik parazitler gibi çevresel faktörlerden etkilenirler ve performansları bu faktörler etkisinde değişkenlik gösterebilir. Bu nedenle FKF'lerin asıl gücü sadece rassal olmalarına değil, farklı cihazlarda ve farklı ortamlarda farklılık gösterebilmeleri ve aynı zamanda bazen farklı çevresel koşullarda aynı olabilmeleridir.
+
+== Doğrudan Tanımlanmış Rassallık Kullanan FKF'ler ==
+Bu tarz FKF'ler temel rassallık özelliklerini taşıyan FKF'lerle kıyaslandığında, çevresel faktörlerden daha az etkilendikleri ve cihazları birbirinden ayırabilme konusunda daha güçlü oldukları görülür. Bunun sebebi, daha farklı prensipler kullanıyor olmaları ve bu FKF'lerin parametrelerinin doğrudan kontrol edilmiş ve optimize edilmiş olmasıdır.
+
+=== Optik FKF ===
+Optik FKF, fiziksel tek yönlü bir fonksiyondur ve içinde ışık dağıtan parçalar olan şeffaf bir malzemeden oluşur. Eğer bir lazer ışını bu malzemenin üzerine yansırsa, rastgele ve benzersiz bir örüntü oluşturur. Işığı dağıtan parçaların yerleştirilmesi kontrol edilmeyen bir işlemdir ve lazer ile parçacıklar arasındaki etkileşim oldukça karışıktır. Bu nedenle aynı örüntüyü oluşturabilecek farklı bir FKF oluşturmak çok zordur. Fonksiyonun kopyalanamaz olduğu varsayımı da buradan gelir.
+
+=== Kaplama FKF ===
+Kaplama FKF'si entegre devrelerin (IC) üst tabakasında oluşturulabilir. Normal bir entegre devrenin üzerinde metal bir ağ örgüsü tarak şeklinde dizilmiştir. Tarak yapısının yanları ve üstündeki boşlukları opak bir madde ve rastgele dielektrik parçacıklarla doldurulmuştur. Rastgele yerleşim, boyut ve parçacıkların dielektrik kuvveti sayesinde metal kablolar arasındaki kapasitans belli bir seviyeye kadar rassal olur. Bu özgün rastgelelik özelliği aynı zamanda kaplama FKF'sini kullanan bir cihaz için özgün bir tanımlayıcı oluşturulmasında kullanılabilir. Aynı zamanda entegre devrenin üstünün opak madde ile kaplanması, o cihazın alt tabakasının ters mühendislik.gibi saldırılara karşıda koruyabilir. Bunun sebebi bir saldırgan opak maddeyi çıkarmaya çalıştığında kapasitansı da değiştirmesi ve bu nedenle özgün tanımlayıcının da farklılaşmasıdır. Kopyalanamayan bir tanımlayıcının kaplama FKF'si kullanılarak nasıl elde edildiği gösterilmiştir.
+
+== Temel Rassallık Kullanan FKF'ler ==
+Doğrudan tanımlanmış rassallık kullanan FKF'lerin aksine temel rassallık kullanılan FKF'ler daha çok tercih edilmektedir. Bunun sebebi, bu FKF'lerin yapım aşamasında değişikliğe uğratılmaksızın bir tasarımda kullanılabilmeleridir.
+
+=== Gecikme FKF ===
+Gecikme FKF'leri silikon üzerindeki kablolar ve devre elemanlarının gecikmelerinden faydalanır. Verilen girdiye göre devre içinde bir yarış oluşturulur. İki farklı yolu izleyen devrelerden hangisinin önce geldiği belirlenir. Genellikle flip flop olarak tasarlanan bir hakem, hangi bağlantının önce geldiğine bağlı olarak 1 veya 0 çıktısı üretir. Birçok devrenin gerçekleştirilebilmesi olasıdır ve bunlardan en az ikisi fabrikasyondur. Aynı devre düzenine sahip olabilmesi için tasarlanan iki farklı çipin mantık fonksiyonlarının rassal gecikme farkları nedeniyle farklı olması beklenir.
+Geciktirici bir döngüye dayanan FKF(örnek olarak Halka Osilatör), ilk olarak FKF kısaltmasından ve herhangi bir entegre FKF'den bahsedilen yayımda tanıtılmıştır. Çoklu xor işlemi kullanan bir FKF ise, (FKF kullanarak güvenli bir işlemci oluşturabilme yeteneği olduğundan) RF ara yüzü yardımıyla sahtekarlığa karşı uygulamalarda RFID kullanımını kolaylaştırmıştır.
+
+=== SRAM FKF ===
+Bu FKF'ler SRAM hafıza birimi bulunduran bütün entegre devrelerde mevcuttur. Birçok makalede SRAM tabanlı FKF'ler davranış oluşturma aşaması ve sahtekârlık karşıtı uygulamalarda kullanım konuları altında incelenmiştir. Bu makalelerden birçoğu gizli bir anahtarı dijital formda olmayan güvenli bir şekilde depolayabilecek bir sistem tasarımına olanak sağlamış ve ilerletmiştir.
+Buna örnek olarak, RFID etiketi verilebilir. RFID etiketi kolayca kopyalanabilirken, bir FKF eklendiğinde, makul bir zamanda kopyasını oluşturabilmek oldukça zorlaşmıştır.
+Aynı zamanda, çeşitli devre temaları için SRAM tabanlı çip tanımlaması konusunda birçok patent de bulunmaktadır. 2000'lerdeki SRAM tabanlı güvenlik sistemlerinin tanımlamasında FKF terimi yerine çip özdeşleştirme terimi kullanılmıştır. Fakat günümüzde bu konu hakkında FKF teriminin kullanılması araştırma toplulukları tarafından kabul edilmiştir.
+
+=== Kelebek FKF ===
+Kelebek FKF'si 2 mandalın ya da flip flop'un çapraz eşlenmesine dayanır. Bu FKF'de kullanılan mekanizma SRAM FKF'sine benzese de herhangi bir SRAM içeren FPGA'de kullanılabilme avantajına sahiptir.
+
+=== İki Durumlu Halka FKF ===
+İki durumlu halka FKF ya da kısa olarak İDH- FKF Q Chen et al tarafından tanıtılmıştır. İDH- FKF'nin çalışma prensibi, çift sayıda inverterdan oluşan bir halkanın 2 olası sabit durumu olmasıdır. İnverter sayısını iki katına çıkartarak ve aralarına çoklayıcı yerleştirerek, İDH- FKF'lerden çok sayıda kimlik sorgu/yanıt ikilisi elde etmemiz mümkündür.
+
+=== Dijital FKF ===
+Dijital FKF geleneksel analog silikon FKF'lerin zafiyetlerini çizebilmiştir. Parmak izinin transistörlere bağlı olduğu analog FKF'lerin aksine dijital devrelerin parmak izi litografi çeşitliliklerinden elde edilen geometrik rassallığa bağlı olan VLSI (Çok geniş ölçekli tümleşim)'den çıkarılır. Böyle bağlantılar CMOS VLSI devreleriyle, kısa devre, kayar nokta kapısı gerilimi gibi sebeplerle uyumsuzluk çıkarabilir. Bu nedenle güvensizdirler. Bu sorunu çözmek için bir çözüm eğimli flip-flop kullanarak her bir CMOS transistörün işlem durumunun sabit olması sağlanabilir. Bu şekilde devrenin kendisinin de çevresel ve işlemsel değişikliklere bağışık olduğundan emin olunabilir.
+
+=== Manyetik FKF ===
+Manyetik FKF, bir manyetik şeritli kart üzerinde bulunur. Manyetik medyanın fiziksel yapısı, üretim sürecinde bir karta milyarlarca baryum ferrit parçacığını dağıtarak üretilir. Parçacıkların birçok farklı şekli ve boyutu vardır. Oluşturulan bu bulamaç bir reseptör katmanına uygulanır. Parçacıklar tıpkı bir avuç dolusu manyetik kumu taşıyıcıya dökmüşçesine rastgele dağılırlar. Kumu 2. Bir defa aynı şemayı taşıyacak şekilde dökmek, parçacıkların kaç tanesinin yolundan saptığı ve rastgele geometri ve şekillerinden dolayı fiziksel olarak imkânsızdır. Üretim sürecinde oluşan rassallık kontrol altına alınamaz. Bu da manyetik FKF'yi klasik bir temel rassallık kullanan FKF sınıfına sokar.
+Bulamaç kuruduğu zaman reseptör tabakası şeritler şeklinde kesilir ve plastik kartlara uygulanır. Fakat bu süreçte manyetik şeritteki rassal örüntü değişmez ve değişmemelidir. Fiziksel kopyalanamayan fonksiyonları sayesinde aynı iki manyetik şeritli kart üretilmesi imkânsızdır. Standart boyutlarda kartlar kullanarak aynı FKF'ye sahip olan iki farklı kart üretme olasılığı 900 milyonda 1 olarak hesaplanmıştır. Hatta FKF manyetik olduğundan kart okunabilir ayırt edici bir sinyal yayar.
+
+==== Manyetik FKFyi Kişiselleştirme ====
+Manyetik şeride işlenecek kişisel veriler başka bir rassallık katmanı oluşturur. Kart kişisel ve ayırt edici bilgilerle işlendikten sonra aynı manyetik imzaya sahip 2 farklı manyetik şeritli kart üretilmesi olasılığı yaklaşık 10 milyarda 1 olacaktır. Karta işlenmiş bilgiler, FKF'nin önemli bileşenlerini işaret etmesi için de kullanılabilir. Bu imza dijitalleştirilebilir ve genellikle manyetik parmak izi olarak adlandırılır. Bu kullanıma örnek olarak Magneprint markasının sistemi verilebilir.
+
+==== Manyetik FKF uyarıcı ====
+FKF üzerindeki manyetik kafa bir uyarıcı olarak davranır ve rassal manyetik sinyali güçlendirir. Manyetik kafanın hız, basınç, yön, ivme ve farklı FKF elemanlarından etkilenen karmaşık etkileşimi sayesinde, kafanın manyetik FKF üzerindeki her hareketinde rassal ve ayırt edilebilir bir sinyal oluşur. B durumu binlerce notalı bir şarkı olarak da düşünebilirsiniz. Kafanı bir kart üzerinde birçok kez gezmesi sonucu aynı notaların tekrar tekrar aynı örüntüde çıkma olasılığı 100 milyonda 1'dir. Fakat genel melodi yine de ayırt edilebilir.
+
+==== Manyetik FKF'nin Kullanımları ====
+Manyetik kafanın manyetik şerit ile etkileşimi sonucu oluşan rassal FKF davranışı, manyetik FKF'yi dinamik jeton kimlik doğrulama, adli kimlik, anahtar oluşturma, bir kerelik parolalar ve dijital imzalar gibi konularda kullanışlı kılar.
+
+=== Metal Direnç FKF ===
+Metal direnç FKF entropisini güç dağıtım şebekesine ve entegre devreye bağlı olan metal kontaklar ve kablolar arasındaki rassal fiziksel çeşitlilikten sağlar. Bir entegre devredeki rassal direnç çeşitliliklerini güçlendirmek için bazı faktörlerin değiştirilmesi birçok avantaj sağlar. Bunlardan bazıları:
+
+Sıcaklık ve gerilim kararlılığı: Sıcaklık ve gerilim çeşitliliği, aynı bit dizisinin daha sonra tekrar üretilmesi gereken uygulamalarda FKF'ler için en önemli zorluğu yaratır. Metal direnci transistörlerden farklı olarak, sıcaklıkla doğru orantılı olarak değişir ve gerilimden bağımsızdır. Bu nedenle metal direnci, değişen çevresel koşullara karşı yüksek derecede direnç sağlar.
+Yaygınlık: Günümüzde metal yonga üzerinde bulunan ve FKF entropi kaynağı olan tek, katmanlandırılmış, etkin bir şekilde yüksek yoğunluk sağlayabilen, kompakt ve iletken maddedir. x-y düzleminin altında yatan transistörün üzerine, gelişmiş işlemler sayesinde 11 ya da daha fazla metal katman yaratılabilir.
+Güvenilirlik: Metallerin tükenme mekanizması elektron göçüdür ve bu durum zamanla FKF'nin ayrı bit dizisini tekrar üretebilme yeteneğine zarar verir. Fakat elektron göçü çok iyi anlanmış bir olay olduğundan doğru boyutlarda metal kablo ve kontaklar kullanarak tamamıyla önlenebilmektedir. Buna rağmen HCI ve NBTI(negatif bias sıcaklık istikrarsızlık) gibi sorunları çözmek daha zor olabilmektedir.
+Dayanıklılık: Güncel araştırmalar, transistor tabanlı FKF'lerin, özellikle SRAM FKF'nin kopyalanabileceğini göstermiştir. Metal Direnç FKF'leri bu tip kopyalama saldırılarına dayanıklıdır. Bunun sebebi kopyasıyla eşleşen dirençlerin kablo düzeninin oldukça büyük bir karmaşıklığı olmasıdır. Hatta FKF'nin üstünü örten kalın metal katmanın üstüne bir ya da daha fazla koruyucu katman ekleyerek, metal dirençleri çıkararak kopyalamayı hedefleyen üst katmana denenen saldırıları neredeyse imkânsız hale gelmiştir.
+
+=== Kuantum Bağlayan FKF ===
+Bir sistemin boyutu de Broglie dalga boyunun altına indirildikçe kuantum bağlamanın etkileri oldukça önemli hale geliyor. Kuantum Bağlayan FKF'nin asıl rassallığı atomsal boyuttaki bileşimsel ve yapısal düzensizliklerden gelir. Kuantum Bağlayan FKF'nin fiziksel karakteri bu boyuttaki Kuantum Mekaniğinin etkilerine bağlı iken kuantum mekaniği de rassal atomik yapıya göre belirlenir. Bu tip bir yapıyı kopyalamak, çok sayıda atom olması, atomik düzeydeki işlemlerin kontrol edilmemesi ve atomların manipüle edilememesi gibi sebeplerden ötürü pratikte imkânsızdır.
+Kuantum Bağlama etkilerinin rezonans-tünelleme diyotu gibi cihazların üretimi için kullanılabildiği gösterilmiştir. Bu cihazlar standart yarı iletken üretimi işlemiyle üretilebilir ve toplu üretimle birçok cihazın üretimi paralelleştirilebilir. Bu FKF'yi kopyalamak için atom seviyesinde mühendislik bilgisi gereklidir ve bugüne kadarki en küçük ve en yoğun FKF'dir. Hatta Kuantum Bağlayan FKF'sindeki atomlar bilinçli olarak etkileşimle tekrar düzenlenebilir ve sıfırlanabilir.
+Kristal büyümesi ya da üretimde oluşabilecek sorunlar iki boyutlu materyallerin bant aralıklarında boyutsal farklılıklar yaratabilmektedir. Bu durumda ışıldama (photoluminescence) ölçümleriyle karakteristik bir özellik haline getirilebilir. Açısı ayarlanabilen bir iletim filtresi, basit bir optik ve bir CCD kamera yardımıyla, boyuta bağlı ışıldama yakalanabilir ve bu ışıldama kişisel bir örüntü yaratacak karmaşık bir harita haline getirilebilir.
+
+== Kaynakça ==

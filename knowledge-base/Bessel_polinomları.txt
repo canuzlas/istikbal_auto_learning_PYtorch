@@ -1,0 +1,3391 @@
+# Bessel polinomları
+# Kaynak: Wikipedia - Matematik
+# URL: https://tr.wikipedia.org/wiki/Bessel%20polinomlar%C4%B1
+# Çekilme: 2026-02-28T04:41:01.754Z
+############################################################
+Bessel polinomları, matematikteki ortogonal polinomların bir dizisidir. Bessel polinomlarıyla ilgili birbirinden farklı ama birbiriyle yakından ilişkili çok sayıda tanım vardır. Matematikçiler tarafından tercih edilen tanım şu seriyle verilmektedir:
+
+
+
+
+
+  y
+
+  n
+
+
+  (
+  x
+  )
+  =
+
+  ∑
+
+  k
+  =
+  0
+
+
+  n
+
+
+
+
+
+  (
+  n
+  +
+  k
+  )
+  !
+
+
+  (
+  n
+  −
+  k
+  )
+  !
+  k
+  !
+
+
+
+
+
+
+  (
+
+
+  x
+  2
+
+
+  )
+
+
+  k
+
+
+  .
+
+
+  {\displaystyle y_{n}(x)=\sum _{k=0}^{n}{\frac {(n+k)!}{(n-k)!k!}}\,\left({\frac {x}{2}}\right)^{k}.}
+
+
+Elektrik mühendisleri tarafından tercih edilen başka bir tanım bazen ters Bessel polinomları olarak bilinir.
+
+
+
+
+
+  θ
+
+  n
+
+
+  (
+  x
+  )
+  =
+
+  x
+
+  n
+
+
+
+
+  y
+
+  n
+
+
+  (
+  1
+
+  /
+
+  x
+  )
+  =
+
+  ∑
+
+  k
+  =
+  0
+
+
+  n
+
+
+
+
+
+  (
+  n
+  +
+  k
+  )
+  !
+
+
+  (
+  n
+  −
+  k
+  )
+  !
+  k
+  !
+
+
+
+
+
+
+
+  x
+
+  n
+  −
+  k
+
+
+
+  2
+
+  k
+
+
+
+
+  .
+
+
+  {\displaystyle \theta _{n}(x)=x^{n}\,y_{n}(1/x)=\sum _{k=0}^{n}{\frac {(n+k)!}{(n-k)!k!}}\,{\frac {x^{n-k}}{2^{k}}}.}
+
+
+İkinci tanımın katsayıları birinciyle aynıdır ancak ters sıradadır. Örneğin üçüncü derece Bessel polinomu;
+
+
+
+
+
+  y
+
+  3
+
+
+  (
+  x
+  )
+  =
+  15
+
+  x
+
+  3
+
+
+  +
+  15
+
+  x
+
+  2
+
+
+  +
+  6
+  x
+  +
+  1
+
+
+  {\displaystyle y_{3}(x)=15x^{3}+15x^{2}+6x+1}
+
+
+üçüncü derece ters Bessel polinomu ise;
+
+
+
+
+
+  θ
+
+  3
+
+
+  (
+  x
+  )
+  =
+
+  x
+
+  3
+
+
+  +
+  6
+
+  x
+
+  2
+
+
+  +
+  15
+  x
+  +
+  15.
+
+
+  {\displaystyle \theta _{3}(x)=x^{3}+6x^{2}+15x+15.}
+
+
+Bessel elektronik filtrelerinin tasarımında ters Bessel polinomu kullanılmaktadır.
+
+== Polinomların özellikleri ==
+
+=== Bessel fonksiyonları açısından tanım ===
+Bessel polinomu, polinomun adını aldığı Bessel fonksiyonları kullanılarak da tanımlanabilir.
+
+
+
+
+
+  y
+
+  n
+
+
+  (
+  x
+  )
+  =
+
+
+  x
+
+  n
+
+
+
+  θ
+
+  n
+
+
+  (
+  1
+
+  /
+
+  x
+  )
+
+
+
+  {\displaystyle y_{n}(x)=\,x^{n}\theta _{n}(1/x)\,}
+
+
+
+
+
+
+  y
+
+  n
+
+
+  (
+  x
+  )
+  =
+
+
+
+  2
+
+  π
+  x
+
+
+
+
+
+
+  e
+
+  1
+
+  /
+
+  x
+
+
+
+  K
+
+  n
+  +
+
+
+  1
+  2
+
+
+
+
+  (
+  1
+
+  /
+
+  x
+  )
+
+
+  {\displaystyle y_{n}(x)={\sqrt {\frac {2}{\pi x}}}\,e^{1/x}K_{n+{\frac {1}{2}}}(1/x)}
+
+
+
+
+
+
+  θ
+
+  n
+
+
+  (
+  x
+  )
+  =
+
+
+
+  2
+  π
+
+
+
+
+
+  x
+
+  n
+  +
+  1
+
+  /
+
+  2
+
+
+
+  e
+
+  x
+
+
+
+  K
+
+  n
+  +
+
+
+  1
+  2
+
+
+
+
+  (
+  x
+  )
+
+
+  {\displaystyle \theta _{n}(x)={\sqrt {\frac {2}{\pi }}}\,x^{n+1/2}e^{x}K_{n+{\frac {1}{2}}}(x)}
+
+
+burada Kn (x) ikinci türden değiştirilmiş bir Bessel fonksiyonudur, yn(x) sıradan bir polinomdur ve θn (x) ters polinomdur.Örneğin:
+
+
+
+
+
+  y
+
+  3
+
+
+  (
+  x
+  )
+  =
+  15
+
+  x
+
+  3
+
+
+  +
+  15
+
+  x
+
+  2
+
+
+  +
+  6
+  x
+  +
+  1
+  =
+
+
+
+  2
+
+  π
+  x
+
+
+
+
+
+
+  e
+
+  1
+
+  /
+
+  x
+
+
+
+  K
+
+  3
+  +
+
+
+  1
+  2
+
+
+
+
+  (
+  1
+
+  /
+
+  x
+  )
+
+
+  {\displaystyle y_{3}(x)=15x^{3}+15x^{2}+6x+1={\sqrt {\frac {2}{\pi x}}}\,e^{1/x}K_{3+{\frac {1}{2}}}(1/x)}
+
+
+=== Hipergeometrik fonksiyon olarak tanım ===
+Bessel polinomu aynı zamanda birleşik hipergeometrik fonksiyon olarak da tanımlanabilir.
+
+
+
+
+
+  y
+
+  n
+
+
+  (
+  x
+  )
+  =
+
+
+
+  2
+
+
+
+  F
+
+  0
+
+
+  (
+  −
+  n
+  ,
+  n
+  +
+  1
+  ;
+  ;
+  −
+  x
+
+  /
+
+  2
+  )
+  =
+
+
+  (
+
+
+  2
+  x
+
+
+  )
+
+
+  −
+  n
+
+
+  U
+
+  (
+
+  −
+  n
+  ,
+  −
+  2
+  n
+  ,
+
+
+  2
+  x
+
+
+
+  )
+
+  =
+
+
+  (
+
+
+  2
+  x
+
+
+  )
+
+
+  n
+  +
+  1
+
+
+  U
+
+  (
+
+  n
+  +
+  1
+  ,
+  2
+  n
+  +
+  2
+  ,
+
+
+  2
+  x
+
+
+
+  )
+
+  .
+
+
+  {\displaystyle y_{n}(x)=\,_{2}F_{0}(-n,n+1;;-x/2)=\left({\frac {2}{x}}\right)^{-n}U\left(-n,-2n,{\frac {2}{x}}\right)=\left({\frac {2}{x}}\right)^{n+1}U\left(n+1,2n+2,{\frac {2}{x}}\right).}
+
+
+Benzer bir ifade genelleştirilmiş Bessel polinomları için de geçerlidir (aşağıya bakınız):
+
+
+
+
+
+  y
+
+  n
+
+
+  (
+  x
+  ;
+  a
+  ,
+  b
+  )
+  =
+
+
+
+  2
+
+
+
+  F
+
+  0
+
+
+  (
+  −
+  n
+  ,
+  n
+  +
+  a
+  −
+  1
+  ;
+  ;
+  −
+  x
+
+  /
+
+  b
+  )
+  =
+
+
+  (
+
+
+  b
+  x
+
+
+  )
+
+
+  n
+  +
+  a
+  −
+  1
+
+
+  U
+
+  (
+
+  n
+  +
+  a
+  −
+  1
+  ,
+  2
+  n
+  +
+  a
+  ,
+
+
+  b
+  x
+
+
+
+  )
+
+  .
+
+
+  {\displaystyle y_{n}(x;a,b)=\,_{2}F_{0}(-n,n+a-1;;-x/b)=\left({\frac {b}{x}}\right)^{n+a-1}U\left(n+a-1,2n+a,{\frac {b}{x}}\right).}
+
+
+Ters Bessel polinomu genelleştirilmiş bir Laguerre polinomu olarak tanımlanabilir:
+
+
+
+
+
+  θ
+
+  n
+
+
+  (
+  x
+  )
+  =
+
+
+
+  n
+  !
+
+
+  (
+  −
+  2
+
+  )
+
+  n
+
+
+
+
+
+
+
+  L
+
+  n
+
+
+  −
+  2
+  n
+  −
+  1
+
+
+  (
+  2
+  x
+  )
+
+
+  {\displaystyle \theta _{n}(x)={\frac {n!}{(-2)^{n}}}\,L_{n}^{-2n-1}(2x)}
+
+
+buradan hipergeometrik bir fonksiyon olarak da tanımlanabileceği sonucu çıkar:
+
+
+
+
+
+  θ
+
+  n
+
+
+  (
+  x
+  )
+  =
+
+
+
+  (
+  −
+  2
+  n
+
+  )
+
+  n
+
+
+
+
+  (
+  −
+  2
+
+  )
+
+  n
+
+
+
+
+
+
+
+
+
+  1
+
+
+
+  F
+
+  1
+
+
+  (
+  −
+  n
+  ;
+  −
+  2
+  n
+  ;
+  2
+  x
+  )
+
+
+  {\displaystyle \theta _{n}(x)={\frac {(-2n)_{n}}{(-2)^{n}}}\,\,_{1}F_{1}(-n;-2n;2x)}
+
+
+burada (− 2n)n Pochhammer sembolüdür (yükselen faktöriyel).
+
+=== Oluşturma işlevi ===
+İndeks kaydırılmış Bessel polinomları üretme işlevine sahiptir;
+
+
+
+
+
+  ∑
+
+  n
+  =
+  0
+
+
+  ∞
+
+
+
+
+
+  2
+  π
+
+
+
+
+  x
+
+  n
+  +
+
+
+  1
+  2
+
+
+
+
+
+  e
+
+  x
+
+
+
+  K
+
+  n
+  −
+
+
+  1
+  2
+
+
+
+
+  (
+  x
+  )
+
+
+
+  t
+
+  n
+
+
+
+  n
+  !
+
+
+
+  =
+  1
+  +
+  x
+
+  ∑
+
+  n
+  =
+  1
+
+
+  ∞
+
+
+
+  θ
+
+  n
+  −
+  1
+
+
+  (
+  x
+  )
+
+
+
+  t
+
+  n
+
+
+
+  n
+  !
+
+
+
+  =
+
+  e
+
+  x
+  (
+  1
+  −
+
+
+  1
+  −
+  2
+  t
+
+
+  )
+
+
+  .
+
+
+  {\displaystyle \sum _{n=0}^{\infty }{\sqrt {\frac {2}{\pi }}}x^{n+{\frac {1}{2}}}e^{x}K_{n-{\frac {1}{2}}}(x){\frac {t^{n}}{n!}}=1+x\sum _{n=1}^{\infty }\theta _{n-1}(x){\frac {t^{n}}{n!}}=e^{x(1-{\sqrt {1-2t}})}.}
+
+
+Göre farklılaşan
+
+
+
+  t
+
+
+  {\displaystyle t}
+
+, iptal etme
+
+
+
+  x
+
+
+  {\displaystyle x}
+
+, polinomlar için üretme fonksiyonunu verir
+
+
+
+  {
+
+  θ
+
+  n
+
+
+
+  }
+
+  n
+  ≥
+  0
+
+
+
+
+  {\displaystyle \{\theta _{n}\}_{n\geq 0}}
+
+.
+
+
+
+
+
+  ∑
+
+  n
+  =
+  0
+
+
+  ∞
+
+
+
+  θ
+
+  n
+
+
+  (
+  x
+  )
+
+
+
+  t
+
+  n
+
+
+
+  n
+  !
+
+
+
+  =
+
+
+  1
+
+  1
+  −
+  2
+  t
+
+
+
+
+  e
+
+  x
+  (
+  1
+  −
+
+
+  1
+  −
+  2
+  t
+
+
+  )
+
+
+  .
+
+
+  {\displaystyle \sum _{n=0}^{\infty }\theta _{n}(x){\frac {t^{n}}{n!}}={\frac {1}{\sqrt {1-2t}}}e^{x(1-{\sqrt {1-2t}})}.}
+
+
+Benzer üretme fonksiyonu ve (𝑦𝑛 polinomlar da) aşağıdakiler için de mevcuttur:
+
+
+
+
+
+  ∑
+
+  n
+  =
+  0
+
+
+  ∞
+
+
+
+  y
+
+  n
+  −
+  1
+
+
+  (
+  x
+  )
+
+
+
+  t
+
+  n
+
+
+
+  n
+  !
+
+
+
+  =
+  exp
+  ⁡
+
+  (
+
+
+
+  1
+  −
+
+
+  1
+  −
+  2
+  x
+  t
+
+
+
+  x
+
+
+  )
+
+  .
+
+
+  {\displaystyle \sum _{n=0}^{\infty }y_{n-1}(x){\frac {t^{n}}{n!}}=\exp \left({\frac {1-{\sqrt {1-2xt}}}{x}}\right).}
+
+
+Ayarlamanın ardından
+
+
+
+  t
+  =
+  z
+  −
+  x
+
+  z
+
+  2
+
+
+
+  /
+
+  2
+
+
+  {\displaystyle t=z-xz^{2}/2}
+
+ üstel fonksiyon için aşağıdaki gösterime sahiptir:
+
+
+
+
+
+  e
+
+  z
+
+
+  =
+
+  ∑
+
+  n
+  =
+  0
+
+
+  ∞
+
+
+
+  y
+
+  n
+  −
+  1
+
+
+  (
+  x
+  )
+
+
+
+  (
+  z
+  −
+  x
+
+  z
+
+  2
+
+
+
+  /
+
+  2
+
+  )
+
+  n
+
+
+
+
+  n
+  !
+
+
+
+  .
+
+
+  {\displaystyle e^{z}=\sum _{n=0}^{\infty }y_{n-1}(x){\frac {(z-xz^{2}/2)^{n}}{n!}}.}
+
+
+=== Özyineleme ===
+Bessel polinomu aynı zamanda bir yineleme formülüyle de tanımlanabilir:
+
+
+
+
+
+  y
+
+  0
+
+
+  (
+  x
+  )
+  =
+  1
+
+
+
+  {\displaystyle y_{0}(x)=1\,}
+
+
+
+
+
+
+  y
+
+  1
+
+
+  (
+  x
+  )
+  =
+  x
+  +
+  1
+
+
+
+  {\displaystyle y_{1}(x)=x+1\,}
+
+
+
+
+
+
+  y
+
+  n
+
+
+  (
+  x
+  )
+  =
+  (
+  2
+  n
+
+  −
+
+  1
+  )
+  x
+
+
+  y
+
+  n
+  −
+  1
+
+
+  (
+  x
+  )
+  +
+
+  y
+
+  n
+  −
+  2
+
+
+  (
+  x
+  )
+
+
+
+  {\displaystyle y_{n}(x)=(2n\!-\!1)x\,y_{n-1}(x)+y_{n-2}(x)\,}
+
+
+ve
+
+
+
+
+
+  θ
+
+  0
+
+
+  (
+  x
+  )
+  =
+  1
+
+
+
+  {\displaystyle \theta _{0}(x)=1\,}
+
+
+
+
+
+
+  θ
+
+  1
+
+
+  (
+  x
+  )
+  =
+  x
+  +
+  1
+
+
+
+  {\displaystyle \theta _{1}(x)=x+1\,}
+
+
+
+
+
+
+  θ
+
+  n
+
+
+  (
+  x
+  )
+  =
+  (
+  2
+  n
+
+  −
+
+  1
+  )
+
+  θ
+
+  n
+  −
+  1
+
+
+  (
+  x
+  )
+  +
+
+  x
+
+  2
+
+
+
+  θ
+
+  n
+  −
+  2
+
+
+  (
+  x
+  )
+
+
+
+  {\displaystyle \theta _{n}(x)=(2n\!-\!1)\theta _{n-1}(x)+x^{2}\theta _{n-2}(x)\,}
+
+
+=== Diferansiyel denklem ===
+Bessel polinomu aşağıdaki diferansiyel denkleme uyar:
+
+
+
+
+
+  x
+
+  2
+
+
+
+
+
+
+  d
+
+  2
+
+
+
+  y
+
+  n
+
+
+  (
+  x
+  )
+
+
+  d
+
+  x
+
+  2
+
+
+
+
+
+  +
+  2
+  (
+  x
+
+  +
+
+  1
+  )
+
+
+
+  d
+
+  y
+
+  n
+
+
+  (
+  x
+  )
+
+
+  d
+  x
+
+
+
+  −
+  n
+  (
+  n
+  +
+  1
+  )
+
+  y
+
+  n
+
+
+  (
+  x
+  )
+  =
+  0
+
+
+  {\displaystyle x^{2}{\frac {d^{2}y_{n}(x)}{dx^{2}}}+2(x\!+\!1){\frac {dy_{n}(x)}{dx}}-n(n+1)y_{n}(x)=0}
+
+
+ve
+
+
+
+
+  x
+
+
+
+
+  d
+
+  2
+
+
+
+  θ
+
+  n
+
+
+  (
+  x
+  )
+
+
+  d
+
+  x
+
+  2
+
+
+
+
+
+  −
+  2
+  (
+  x
+
+  +
+
+  n
+  )
+
+
+
+  d
+
+  θ
+
+  n
+
+
+  (
+  x
+  )
+
+
+  d
+  x
+
+
+
+  +
+  2
+  n
+
+
+  θ
+
+  n
+
+
+  (
+  x
+  )
+  =
+  0
+
+
+  {\displaystyle x{\frac {d^{2}\theta _{n}(x)}{dx^{2}}}-2(x\!+\!n){\frac {d\theta _{n}(x)}{dx}}+2n\,\theta _{n}(x)=0}
+
+
+=== Diklik ===
+Bessel polinomları ağırlığa göre diktir
+
+
+
+
+  e
+
+  −
+  2
+
+  /
+
+  x
+
+
+
+
+  {\displaystyle e^{-2/x}}
+
+ karmaşık düzlemin birim çemberi üzerine entegre edilmiştir. Başka bir deyişle, eğer
+
+
+
+  n
+  ≠
+  m
+
+
+  {\displaystyle n\neq m}
+
+ ise;
+
+
+
+
+
+  ∫
+
+  0
+
+
+  2
+  π
+
+
+
+  y
+
+  n
+
+
+
+  (
+
+  e
+
+  i
+  θ
+
+
+  )
+
+
+  y
+
+  m
+
+
+
+  (
+
+  e
+
+  i
+  θ
+
+
+  )
+
+  i
+
+  e
+
+  i
+  θ
+
+
+
+  d
+
+  θ
+  =
+  0
+
+
+  {\displaystyle \int _{0}^{2\pi }y_{n}\left(e^{i\theta }\right)y_{m}\left(e^{i\theta }\right)ie^{i\theta }\mathrm {d} \theta =0}
+
+
+== Genelleme ==
+
+=== Açık Form ===
+Bessel polinomlarının literatürde aşağıdaki gibi bir genellemesi önerilmiştir:
+
+
+
+
+
+  y
+
+  n
+
+
+  (
+  x
+  ;
+  α
+  ,
+  β
+  )
+  :=
+  (
+  −
+  1
+
+  )
+
+  n
+
+
+  n
+  !
+
+
+  (
+
+
+  x
+  β
+
+
+  )
+
+
+  n
+
+
+
+  L
+
+  n
+
+
+  (
+  −
+  1
+  −
+  2
+  n
+  −
+  α
+  )
+
+
+
+  (
+
+
+  β
+  x
+
+
+  )
+
+  ,
+
+
+  {\displaystyle y_{n}(x;\alpha ,\beta ):=(-1)^{n}n!\left({\frac {x}{\beta }}\right)^{n}L_{n}^{(-1-2n-\alpha )}\left({\frac {\beta }{x}}\right),}
+
+
+karşılık gelen ters polinomlar
+
+
+
+
+
+  θ
+
+  n
+
+
+  (
+  x
+  ;
+  α
+  ,
+  β
+  )
+  :=
+
+
+
+  n
+  !
+
+
+  (
+  −
+  β
+
+  )
+
+  n
+
+
+
+
+
+
+  L
+
+  n
+
+
+  (
+  −
+  1
+  −
+  2
+  n
+  −
+  α
+  )
+
+
+  (
+  β
+  x
+  )
+  =
+
+  x
+
+  n
+
+
+
+  y
+
+  n
+
+
+
+  (
+
+
+
+  1
+  x
+
+
+  ;
+  α
+  ,
+  β
+
+  )
+
+  .
+
+
+  {\displaystyle \theta _{n}(x;\alpha ,\beta ):={\frac {n!}{(-\beta )^{n}}}L_{n}^{(-1-2n-\alpha )}(\beta x)=x^{n}y_{n}\left({\frac {1}{x}};\alpha ,\beta \right).}
+
+
+Açık katsayılar
+
+
+
+
+  y
+
+  n
+
+
+  (
+  x
+  ;
+  α
+  ,
+  β
+  )
+
+
+  {\displaystyle y_{n}(x;\alpha ,\beta )}
+
+ polinomlar şunlardır:
+
+
+
+
+
+  y
+
+  n
+
+
+  (
+  x
+  ;
+  α
+  ,
+  β
+  )
+  =
+
+  ∑
+
+  k
+  =
+  0
+
+
+  n
+
+
+
+
+
+  (
+
+
+  n
+  k
+
+
+  )
+
+
+
+  (
+  n
+  +
+  k
+  +
+  α
+  −
+  2
+
+  )
+
+
+  k
+  _
+
+
+
+
+
+  (
+
+
+  x
+  β
+
+
+  )
+
+
+  k
+
+
+  .
+
+
+  {\displaystyle y_{n}(x;\alpha ,\beta )=\sum _{k=0}^{n}{\binom {n}{k}}(n+k+\alpha -2)^{\underline {k}}\left({\frac {x}{\beta }}\right)^{k}.}
+
+
+Sonuç olarak,
+
+
+
+
+  θ
+
+  n
+
+
+  (
+  x
+  ;
+  α
+  ,
+  β
+  )
+
+
+  {\displaystyle \theta _{n}(x;\alpha ,\beta )}
+
+ polinomlar açıkça şu şekilde yazılabilir:
+
+
+
+
+
+  θ
+
+  n
+
+
+  (
+  x
+  ;
+  α
+  ,
+  β
+  )
+  =
+
+  ∑
+
+  k
+  =
+  0
+
+
+  n
+
+
+
+
+
+  (
+
+
+  n
+  k
+
+
+  )
+
+
+
+  (
+  2
+  n
+  −
+  k
+  +
+  α
+  −
+  2
+
+  )
+
+
+
+  n
+  −
+  k
+
+  _
+
+
+
+
+
+
+  x
+
+  k
+
+
+
+  β
+
+  n
+  −
+  k
+
+
+
+
+  .
+
+
+  {\displaystyle \theta _{n}(x;\alpha ,\beta )=\sum _{k=0}^{n}{\binom {n}{k}}(2n-k+\alpha -2)^{\underline {n-k}}{\frac {x^{k}}{\beta ^{n-k}}}.}
+
+
+Ağırlıklandırma fonksiyonu için;
+
+
+
+
+  ρ
+  (
+  x
+  ;
+  α
+  ,
+  β
+  )
+  :=
+
+
+
+  1
+
+
+
+  F
+
+  1
+
+
+
+  (
+
+  1
+  ,
+  α
+  −
+  1
+  ,
+  −
+
+
+  β
+  x
+
+
+
+  )
+
+
+
+  {\displaystyle \rho (x;\alpha ,\beta ):=\,_{1}F_{1}\left(1,\alpha -1,-{\frac {\beta }{x}}\right)}
+
+
+ilişki için diktirler;
+
+
+
+
+  0
+  =
+
+  ∮
+
+  c
+
+
+  ρ
+  (
+  x
+  ;
+  α
+  ,
+  β
+  )
+
+  y
+
+  n
+
+
+  (
+  x
+  ;
+  α
+  ,
+  β
+  )
+
+  y
+
+  m
+
+
+  (
+  x
+  ;
+  α
+  ,
+  β
+  )
+
+  d
+
+  x
+
+
+  {\displaystyle 0=\oint _{c}\rho (x;\alpha ,\beta )y_{n}(x;\alpha ,\beta )y_{m}(x;\alpha ,\beta )\mathrm {d} x}
+
+
+m ≠ n ve c için 0 noktasını çevreleyen bir eğri vardır.
+α = β = 2, Bessel polinomları üzerinde özelleşir; bu durumda ρ(x) = exp(− 2 / x) olur.
+
+=== Bessel polinomları için Rodrigues formülü ===
+Yukarıdaki diferansiyel denklemin özel çözümleri olarak Bessel polinomları için Rodrigues formülü şu şekildedir :
+
+
+
+
+
+  B
+
+  n
+
+
+  (
+  α
+  ,
+  β
+  )
+
+
+  (
+  x
+  )
+  =
+
+
+
+  a
+
+  n
+
+
+  (
+  α
+  ,
+  β
+  )
+
+
+
+
+  x
+
+  α
+
+
+
+  e
+
+  −
+
+
+  β
+  x
+
+
+
+
+
+
+
+
+
+  (
+
+
+  d
+
+  d
+  x
+
+
+
+  )
+
+
+  n
+
+
+  (
+
+  x
+
+  α
+  +
+  2
+  n
+
+
+
+  e
+
+  −
+
+
+  β
+  x
+
+
+
+
+  )
+
+
+  {\displaystyle B_{n}^{(\alpha ,\beta )}(x)={\frac {a_{n}^{(\alpha ,\beta )}}{x^{\alpha }e^{-{\frac {\beta }{x}}}}}\left({\frac {d}{dx}}\right)^{n}(x^{\alpha +2n}e^{-{\frac {\beta }{x}}})}
+
+
+bu durumda a (α, β)n normalleştirme katsayılarıdır.
+
+=== İlişkili Bessel polinomları ===
+Bu genellemeye göre ilişkili Bessel polinomları için aşağıdaki genelleştirilmiş diferansiyel denkleme sahibiz:
+
+
+
+
+
+  x
+
+  2
+
+
+
+
+
+
+  d
+
+  2
+
+
+
+  B
+
+  n
+  ,
+  m
+
+
+  (
+  α
+  ,
+  β
+  )
+
+
+  (
+  x
+  )
+
+
+  d
+
+  x
+
+  2
+
+
+
+
+
+  +
+  [
+  (
+  α
+  +
+  2
+  )
+  x
+  +
+  β
+  ]
+
+
+
+  d
+
+  B
+
+  n
+  ,
+  m
+
+
+  (
+  α
+  ,
+  β
+  )
+
+
+  (
+  x
+  )
+
+
+  d
+  x
+
+
+
+  −
+
+  [
+
+  n
+  (
+  α
+  +
+  n
+  +
+  1
+  )
+  +
+
+
+
+  m
+  β
+
+  x
+
+
+
+  ]
+
+
+  B
+
+  n
+  ,
+  m
+
+
+  (
+  α
+  ,
+  β
+  )
+
+
+  (
+  x
+  )
+  =
+  0
+
+
+  {\displaystyle x^{2}{\frac {d^{2}B_{n,m}^{(\alpha ,\beta )}(x)}{dx^{2}}}+[(\alpha +2)x+\beta ]{\frac {dB_{n,m}^{(\alpha ,\beta )}(x)}{dx}}-\left[n(\alpha +n+1)+{\frac {m\beta }{x}}\right]B_{n,m}^{(\alpha ,\beta )}(x)=0}
+
+
+Böylece
+
+
+
+  0
+  ≤
+  m
+  ≤
+  n
+
+
+  {\displaystyle 0\leq m\leq n}
+
+ . Çözümler şunlardır:
+
+
+
+
+
+  B
+
+  n
+  ,
+  m
+
+
+  (
+  α
+  ,
+  β
+  )
+
+
+  (
+  x
+  )
+  =
+
+
+
+  a
+
+  n
+  ,
+  m
+
+
+  (
+  α
+  ,
+  β
+  )
+
+
+
+
+  x
+
+  α
+  +
+  m
+
+
+
+  e
+
+  −
+
+
+  β
+  x
+
+
+
+
+
+
+
+
+
+  (
+
+
+  d
+
+  d
+  x
+
+
+
+  )
+
+
+  n
+  −
+  m
+
+
+  (
+
+  x
+
+  α
+  +
+  2
+  n
+
+
+
+  e
+
+  −
+
+
+  β
+  x
+
+
+
+
+  )
+
+
+  {\displaystyle B_{n,m}^{(\alpha ,\beta )}(x)={\frac {a_{n,m}^{(\alpha ,\beta )}}{x^{\alpha +m}e^{-{\frac {\beta }{x}}}}}\left({\frac {d}{dx}}\right)^{n-m}(x^{\alpha +2n}e^{-{\frac {\beta }{x}}})}
+
+
+== Sıfırlar ==
+Eğer biri sıfırları gösteriyorsa
+
+
+
+
+  y
+
+  n
+
+
+  (
+  x
+  ;
+  α
+  ,
+  β
+  )
+
+
+  {\displaystyle y_{n}(x;\alpha ,\beta )}
+
+ gibi
+
+
+
+
+  α
+
+  k
+
+
+  (
+  n
+  )
+
+
+  (
+  α
+  ,
+  β
+  )
+
+
+  {\displaystyle \alpha _{k}^{(n)}(\alpha ,\beta )}
+
+ ve
+
+
+
+
+  θ
+
+  n
+
+
+  (
+  x
+  ;
+  α
+  ,
+  β
+  )
+
+
+  {\displaystyle \theta _{n}(x;\alpha ,\beta )}
+
+ ile
+
+
+
+
+  β
+
+  k
+
+
+  (
+  n
+  )
+
+
+  (
+  α
+  ,
+  β
+  )
+
+
+  {\displaystyle \beta _{k}^{(n)}(\alpha ,\beta )}
+
+, bu durumda aşağıdaki tahminler mevcuttur:
+
+
+
+
+
+
+  2
+
+  n
+  (
+  n
+  +
+  α
+  −
+  1
+  )
+
+
+
+  ≤
+
+  α
+
+  k
+
+
+  (
+  n
+  )
+
+
+  (
+  α
+  ,
+  2
+  )
+  ≤
+
+
+  2
+
+  n
+  +
+  α
+  −
+  1
+
+
+
+  ,
+
+
+  {\displaystyle {\frac {2}{n(n+\alpha -1)}}\leq \alpha _{k}^{(n)}(\alpha ,2)\leq {\frac {2}{n+\alpha -1}},}
+
+
+ve
+
+
+
+
+
+
+
+  n
+  +
+  α
+  −
+  1
+
+  2
+
+
+  ≤
+
+  β
+
+  k
+
+
+  (
+  n
+  )
+
+
+  (
+  α
+  ,
+  2
+  )
+  ≤
+
+
+
+  n
+  (
+  n
+  +
+  α
+  −
+  1
+  )
+
+  2
+
+
+  ,
+
+
+  {\displaystyle {\frac {n+\alpha -1}{2}}\leq \beta _{k}^{(n)}(\alpha ,2)\leq {\frac {n(n+\alpha -1)}{2}},}
+
+
+hepsi için
+
+
+
+  α
+  ≥
+  2
+
+
+  {\displaystyle \alpha \geq 2}
+
+ . Üstelik bu sıfırların hepsinin negatif reel kısmı vardır.
+Polinomların sıfırlarının tahminleriyle ilgili daha güçlü teoremlere (daha somut olarak Saff ve Varga'nın Parabol Teoremi veya diferansiyel denklem teknikleri) başvurulursa daha keskin sonuçlar söylenebilir. Sonuçlardan biri şudur:
+
+
+
+
+
+
+  2
+
+  2
+  n
+  +
+  α
+  −
+
+
+  2
+  3
+
+
+
+
+
+  ≤
+
+  α
+
+  k
+
+
+  (
+  n
+  )
+
+
+  (
+  α
+  ,
+  2
+  )
+  ≤
+
+
+  2
+
+  n
+  +
+  α
+  −
+  1
+
+
+
+  .
+
+
+  {\displaystyle {\frac {2}{2n+\alpha -{\frac {2}{3}}}}\leq \alpha _{k}^{(n)}(\alpha ,2)\leq {\frac {2}{n+\alpha -1}}.}
+
+
+== Özel değerler ==
+Bessel polinomları
+
+
+
+
+  y
+
+  n
+
+
+  (
+  x
+  )
+
+
+  {\displaystyle y_{n}(x)}
+
+ kadar
+
+
+
+  n
+  =
+  5
+
+
+  {\displaystyle n=5}
+
+ olduğuna göre;
+
+
+
+
+
+
+
+
+
+  y
+
+  0
+
+
+  (
+  x
+  )
+
+
+
+  =
+  1
+
+
+
+
+
+  y
+
+  1
+
+
+  (
+  x
+  )
+
+
+
+  =
+  x
+  +
+  1
+
+
+
+
+
+  y
+
+  2
+
+
+  (
+  x
+  )
+
+
+
+  =
+  3
+
+  x
+
+  2
+
+
+  +
+  3
+  x
+  +
+  1
+
+
+
+
+
+  y
+
+  3
+
+
+  (
+  x
+  )
+
+
+
+  =
+  15
+
+  x
+
+  3
+
+
+  +
+  15
+
+  x
+
+  2
+
+
+  +
+  6
+  x
+  +
+  1
+
+
+
+
+
+  y
+
+  4
+
+
+  (
+  x
+  )
+
+
+
+  =
+  105
+
+  x
+
+  4
+
+
+  +
+  105
+
+  x
+
+  3
+
+
+  +
+  45
+
+  x
+
+  2
+
+
+  +
+  10
+  x
+  +
+  1
+
+
+
+
+
+  y
+
+  5
+
+
+  (
+  x
+  )
+
+
+
+  =
+  945
+
+  x
+
+  5
+
+
+  +
+  945
+
+  x
+
+  4
+
+
+  +
+  420
+
+  x
+
+  3
+
+
+  +
+  105
+
+  x
+
+  2
+
+
+  +
+  15
+  x
+  +
+  1
+
+
+
+
+
+
+  {\displaystyle {\begin{aligned}y_{0}(x)&=1\\y_{1}(x)&=x+1\\y_{2}(x)&=3x^{2}+3x+1\\y_{3}(x)&=15x^{3}+15x^{2}+6x+1\\y_{4}(x)&=105x^{4}+105x^{3}+45x^{2}+10x+1\\y_{5}(x)&=945x^{5}+945x^{4}+420x^{3}+105x^{2}+15x+1\end{aligned}}}
+
+
+Hiçbir Bessel polinomu, rasyonel katsayılara sahip daha düşük dereceli polinomlara dahil edilemez. Ters Bessel polinomları, katsayıların ters çevrilmesiyle elde edilir. Eşdeğer olarak,
+
+
+
+
+  θ
+
+  k
+
+
+  (
+  x
+  )
+  =
+
+  x
+
+  k
+
+
+
+  y
+
+  k
+
+
+  (
+  1
+
+  /
+
+  x
+  )
+
+
+  {\textstyle \theta _{k}(x)=x^{k}y_{k}(1/x)}
+
+'dir. Bunun sonucunda aşağıdakiler ortaya çıkmaktadır:
+
+
+
+
+
+
+
+
+
+  θ
+
+  0
+
+
+  (
+  x
+  )
+
+
+
+  =
+  1
+
+
+
+
+
+  θ
+
+  1
+
+
+  (
+  x
+  )
+
+
+
+  =
+  x
+  +
+  1
+
+
+
+
+
+  θ
+
+  2
+
+
+  (
+  x
+  )
+
+
+
+  =
+
+  x
+
+  2
+
+
+  +
+  3
+  x
+  +
+  3
+
+
+
+
+
+  θ
+
+  3
+
+
+  (
+  x
+  )
+
+
+
+  =
+
+  x
+
+  3
+
+
+  +
+  6
+
+  x
+
+  2
+
+
+  +
+  15
+  x
+  +
+  15
+
+
+
+
+
+  θ
+
+  4
+
+
+  (
+  x
+  )
+
+
+
+  =
+
+  x
+
+  4
+
+
+  +
+  10
+
+  x
+
+  3
+
+
+  +
+  45
+
+  x
+
+  2
+
+
+  +
+  105
+  x
+  +
+  105
+
+
+
+
+
+  θ
+
+  5
+
+
+  (
+  x
+  )
+
+
+
+  =
+
+  x
+
+  5
+
+
+  +
+  15
+
+  x
+
+  4
+
+
+  +
+  105
+
+  x
+
+  3
+
+
+  +
+  420
+
+  x
+
+  2
+
+
+  +
+  945
+  x
+  +
+  945
+
+
+
+
+
+
+  {\displaystyle {\begin{aligned}\theta _{0}(x)&=1\\\theta _{1}(x)&=x+1\\\theta _{2}(x)&=x^{2}+3x+3\\\theta _{3}(x)&=x^{3}+6x^{2}+15x+15\\\theta _{4}(x)&=x^{4}+10x^{3}+45x^{2}+105x+105\\\theta _{5}(x)&=x^{5}+15x^{4}+105x^{3}+420x^{2}+945x+945\\\end{aligned}}}
+
+
+== Kaynakça ==

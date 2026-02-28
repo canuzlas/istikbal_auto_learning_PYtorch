@@ -1,0 +1,24 @@
+# İstikbal AI — Core Model Bağımlılıkları
+# Apple Silicon (MPS) optimize PyTorch ortamı
+# Hiçbir 3. parti LLM/SLM kullanılmaz — İstikbal sıfırdan inşa edilir.
+#
+# Kurulum:
+#   pip install -r requirements.txt
+
+# Temel ML
+torch
+torchvision
+torchaudio
+
+# Tokenizer eğitimi
+tokenizers
+
+# RAG altyapısı
+chromadb
+sentence-transformers
+
+# API sunucusu
+fastapi
+uvicorn[standard]
+pydantic
+httpx

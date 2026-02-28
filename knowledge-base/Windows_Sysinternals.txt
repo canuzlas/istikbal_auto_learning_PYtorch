@@ -1,0 +1,7 @@
+# Windows Sysinternals
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Windows%20Sysinternals
+# Çekilme: 2026-02-28T04:33:01.910Z
+############################################################
+Microsoft Sysinternals, Microsoft Windows ortamları için yönetim, bakım ve sorun giderme araçları sunan bir web sitesidir. Mark Russinovich ve Bryce Cogswell tarafından, onların gelişmiş sistem araçları ve teknik bilgilerini barındırması için 1996'da kurulmuştur.
+Process Explorer programının yaratıcısıdır.

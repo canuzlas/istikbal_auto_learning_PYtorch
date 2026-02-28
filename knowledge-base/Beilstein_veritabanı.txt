@@ -1,0 +1,7 @@
+# Beilstein veritabanı
+# Kaynak: Wikipedia (Türkçe)
+# URL: https://tr.wikipedia.org/wiki/Beilstein%20veritaban%C4%B1
+# Çekilme: 2026-02-28T12:31:20.388Z
+############################################################
+Beilstein veritabanı, bileşiklerin benzersiz bir şekilde Beilstein Kayıt Numaralarıyla tanımlandığı, organik kimya alanındaki en büyük veritabanıdır. Veritabanı, 1771'den günümüze kadar olan bilimsel literatürü kapsamaktadır ve orijinal bilimsel yayınlardan alınan milyonlarca kimyasal reaksiyon ve madde hakkında deneysel olarak doğrulanmış bilgiler içermektedir.
+Elektronik veritabanı, 1881'de Friedrich Konrad Beilstein tarafından yazılan Handbuch der Organischen Chemie'den (Beilstein'ın Organik Kimya El Kitabı) oluşturuldu, ancak Crossfire Beilstein dahil olmak üzere bir dizi farklı isimle çevrimiçi olarak göründü. İçerik, 2009 yılından bu yana Frankfurt'taki Elsevier Bilgi Sistemleri tarafından "Reaxys" adı altında tutulmakta ve dağıtılmaktadır.

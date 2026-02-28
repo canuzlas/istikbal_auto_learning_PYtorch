@@ -1,0 +1,10 @@
+# Aritmetik geometri
+# Kaynak: Wikipedia - Matematik
+# URL: https://tr.wikipedia.org/wiki/Aritmetik%20geometri
+# Çekilme: 2026-02-28T04:40:59.397Z
+############################################################
+Aritmetik geometri, cebirsel geometri yöntemlerini sayı teorisine uygulayan matematik dalıdır. Bu alan, özellikle tam sayılar veya rasyonel sayılar üzerinde tanımlı cebirsel varyetelerin çözüm kümelerini (örneğin eliptik eğrilerde rasyonel noktalar) inceleyen Diophantine geometri ile eşanlamlı şekilde kullanılmaktadır. Başka bir ifadeyle, tam sayılar halkası gibi sayısal tabanlı şemalar üzerinden tanımlanan cebirsel yapıların analizini içerir.
+Aritmetik geometri, Mordell-Weil teoremi (bir eliptik eğrinin rasyonel noktalarının sonlu küremli bir grup olduğunu söyler) ve Faltings teoremi (genusu 1'den büyük eğriler üzerindeki rasyonel noktaların sonlu olduğu) gibi temel sonuçlarla modern matematiğin temel taşlarını oluşturur.
+Bu disiplin, Fermat'ın Son Teoremi'nin modülerlik yaklaşımıyla Andrew Wiles tarafından çözülmesini de kapsar; ayrıca küme ve modüler formlar gibi yapılarla birlikte, şema teoremi, étale kohezyon ve p-adik Hodge teorisi gibi ileri teknikler üzerinde çalışır.
+
+== Kaynakça ==
